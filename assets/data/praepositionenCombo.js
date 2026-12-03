@@ -21,7 +21,9 @@ export const praepositionenCombo = [
       { combo: "mangeln an", ex: "Es mangelt an Geld." },
       { combo: "arbeiten an", ex: "Die Autorin arbeitet an einem neuen Roman." },
       { combo: "zweifeln an", ex: "Ich zweifle an seiner Ehrlichkeit." },
-      { combo: "es fehlt an", ex: "Es fehlt uns an Geld." }
+      { combo: "es fehlt an", ex: "Es fehlt uns an Geld." },
+      { combo: "leiden an", ex: "Ich leide an Migräne." },
+      { combo: "sparen an", ex: "Wir müssen dringend an den Heizkosten sparen." }
     ],
     adj: [
       { combo: "interessiert an", ex: "Er ist an Musik interessiert." },
@@ -88,7 +90,8 @@ export const praepositionenCombo = [
       { combo: "Verdacht auf", ex: "Sie wurde mit Verdacht auf Cholera ins Krankenhaus eingeliefert." },
       { combo: "Vertrauen auf", ex: "Mein Vertrauen auf seinen Unterstützer ist nicht enttäuscht worden." },
       { combo: "Verzicht auf", ex: "Der Verzicht auf die schon lange geplante Reise fällt mir schwer." },
-      { combo: "Vorfreude auf", ex: "Die Vorfreude auf die Ferien ist bei allen groß." }
+      { combo: "Vorfreude auf", ex: "Die Vorfreude auf die Ferien ist bei allen groß." },
+      { combo: "Rücksicht auf", ex: "Bei der Urlaubsplanung müssen wir Rücksicht auf meine Mutter nehmen – sie kann nicht so gut laufen." }
     ],
     verb: [
       { combo: "warten auf", ex: "Wir warten auf den Bus." },
@@ -105,14 +108,16 @@ export const praepositionenCombo = [
       { combo: "verweisen auf", ex: "Wir verweisen auf die Verblisten in der Grundgrammatik." },
       { combo: "verzichten auf", ex: "Ich verzichte auf das Dessert; ich bin satt." },
       { combo: "sich vorbereiten auf", ex: "Wie bereitest du dich auf das Examen vor?" },
-      { combo: "wirken auf", ex: "Dieses Medikament wirkt auf den Blutdruck." }
+      { combo: "wirken auf", ex: "Dieses Medikament wirkt auf den Blutdruck." },
+      { combo: "sparen auf", ex: "Wir sparen auf eine Weltreise." }
     ],
     adj: [
       { combo: "stolz auf", ex: "Sie ist stolz auf ihren Sohn." },
       { combo: "neidisch auf", ex: "Er ist neidisch auf deinen Erfolg." },
       { combo: "gespannt auf", ex: "Ich bin gespannt auf das Ergebnis." },
       { combo: "angewiesen auf", ex: "Wir sind auf Ihre Hilfe angewiesen." },
-      { combo: "eifersüchtig auf", ex: "Er ist eifersüchtig auf den neuen Kollegen." }
+      { combo: "eifersüchtig auf", ex: "Er ist eifersüchtig auf den neuen Kollegen." },
+      { combo: "wütend auf", ex: "Ich bin so wütend auf meinen Mitbewohner, weil er schon wieder nicht die Küche geputzt hat." }
     ]
   },
   {
@@ -191,7 +196,9 @@ export const praepositionenCombo = [
       { combo: "eintreten für", ex: "Wir treten für die Abschaffung der Todesstrafe ein." },
       { combo: "kämpfen für", ex: "Die Frauen kämpfen für die Gleichberechtigung." },
       { combo: "sich entschuldigen für", ex: "Er entschuldigt sich bei den Nachbarn für den Krach." },
-      { combo: "sich bedanken für", ex: "Ich habe mich bei Otto für das Geschenk bedankt." }
+      { combo: "sich bedanken für", ex: "Ich habe mich bei Otto für das Geschenk bedankt." },
+      { combo: "schwärmen für", ex: "Meine beste Freundin hat früher für meinen Bruder geschwärmt." },
+      { combo: "halten für", ex: "Ich halte meinen Chef für einen wunderbaren Menschen." }
     ],
     adj: [
       { combo: "wichtig für", ex: "Das ist wichtig für mich." },
@@ -259,7 +266,8 @@ export const praepositionenCombo = [
       { combo: "ankommen in", ex: "Das Flugzeug kommt in Berlin an." },
       { combo: "bestehen in", ex: "Die Aufgabe des Rechnungshofes besteht in der Kontrolle der Staatsausgaben." },
       { combo: "sich irren in", ex: "Er hat sich im Datum geirrt." },
-      { combo: "sich unterscheiden in", ex: "Die beiden Medikamente sind gleich; sie unterscheiden sich nur im Preis." }
+      { combo: "sich unterscheiden in", ex: "Die beiden Medikamente sind gleich; sie unterscheiden sich nur im Preis." },
+      { combo: "unterrichten in", ex: "Er unterrichtet die Klasse in Mathematik und Physik." }
     ],
     adj: [
       { combo: "erfahren in", ex: "Er ist in der Politik erfahren." },
@@ -311,7 +319,8 @@ export const praepositionenCombo = [
       { combo: "verhandeln mit", ex: "Die Gewerkschaften verhandeln mit dem Arbeitgeber über eine Lohnerhöhung." },
       { combo: "verwechseln mit", ex: "Ich habe den Portier mit dem Chef verwechselt." },
       { combo: "zusammenhängen mit", ex: "Meine Kopfschmerzen hängen wohl mit einer Erkältung zusammen." },
-      { combo: "zusammenstoßen mit", ex: "Ein Auto stieß mit einem Zug zusammen." }
+      { combo: "zusammenstoßen mit", ex: "Ein Auto stieß mit einem Zug zusammen." },
+      { combo: "sich auseinandersetzen mit", ex: "Im Seminar haben wir uns kritisch mit verschiedenen Texten von Goethe auseinandergesetzt." }
     ],
     adj: [
       { combo: "zufrieden mit", ex: "Ich bin mit dem Ergebnis zufrieden." },
@@ -355,7 +364,8 @@ export const praepositionenCombo = [
       { combo: "Entscheidung über", ex: "Die Entscheidung über die Verwendung der Finanzmittel fällt erst im Mai." },
       { combo: "Freude über", ex: "Verstehen Sie meine Freude über das gute Verhandlungsergebnis?" },
       { combo: "Mitteilung über", ex: "Die Mitteilung über Ort und Zeit der Veranstaltung hat mich nicht erreicht." },
-      { combo: "Verhandlung über", ex: "Die Verhandlungen über den Tarifvertrag werden morgen fortgesetzt." }
+      { combo: "Verhandlung über", ex: "Die Verhandlungen über den Tarifvertrag werden morgen fortgesetzt." },
+      { combo: "Übersicht über", ex: "Am Ende des Kapitels findest du eine Übersicht über die wichtigsten Grammatikthemen für die Prüfung." }
     ],
     verb: [
       { combo: "sprechen über", ex: "Wir sprechen über das Wetter." },
@@ -372,7 +382,9 @@ export const praepositionenCombo = [
       { combo: "nachdenken über", ex: "Ich muss über deinen Vorschlag nachdenken." },
       { combo: "staunen über", ex: "Alle staunten über seine herausragenden Leistungen." },
       { combo: "sich unterhalten über", ex: "Wir haben uns mit unseren Freunden über unsere Ferienpläne unterhalten." },
-      { combo: "sich wundern über", ex: "Ausländer wundern sich oft über die vielen Verkehrsschilder in Deutschland." }
+      { combo: "sich wundern über", ex: "Ausländer wundern sich oft über die vielen Verkehrsschilder in Deutschland." },
+      { combo: "unterrichten über", ex: "Die Polizei hat uns über die Straßensperrung unterrichtet." },
+      { combo: "sich austauschen über", ex: "Wir haben uns zwei Stunden lang über unsere Hunde ausgetauscht." }
     ],
     adj: [
       { combo: "froh über", ex: "Ich bin froh über die Nachricht." },
@@ -382,7 +394,8 @@ export const praepositionenCombo = [
       { combo: "erstaunt über", ex: "Der Student zeigte sich über das gute Prüfungsergebnis erstaunt." },
       { combo: "empört über", ex: "Die Bürger waren empört über den Skandal." },
       { combo: "glücklich über", ex: "Er ist glücklich über das Ende des Bürgerkriegs." },
-      { combo: "verärgert über", ex: "Sie war sehr verärgert über die Verspätung." }
+      { combo: "verärgert über", ex: "Sie war sehr verärgert über die Verspätung." },
+      { combo: "wütend über", ex: "Er war wütend über die schlechte Behandlung im Krankenhaus." }
     ]
   },
   {
@@ -441,7 +454,11 @@ export const praepositionenCombo = [
       { combo: "sich trennen von", ex: "Estrella hat sich von ihrem Mann getrennt." },
       { combo: "sich unterscheiden von", ex: "Das neue Modell unterscheidet sich nur wenig von dem alten." },
       { combo: "erwarten von", ex: "Was erwarten Sie von dieser neuen Methode?" },
-      { combo: "sich verabschieden von", ex: "Er verabschiedete sich am Flughafen von seiner Freundin." }
+      { combo: "sich verabschieden von", ex: "Er verabschiedete sich am Flughafen von seiner Freundin." },
+      { combo: "schwärmen von", ex: "Er schwärmt immer noch von seinem letzten Urlaub in Griechenland." },
+      { combo: "sprechen von", ex: "In dem Interview sprach der Kanzler unter anderem von der Wahl." },
+      { combo: "handeln von", ex: "Das Buch handelt von der Liebe." },
+      { combo: "halten von", ex: "Ich halte nichts von E-Books. Ich lese lieber richtige Bücher." }
     ],
     adj: [
       { combo: "enttäuscht von", ex: "Sind Sie auch von diesem Film enttäuscht?" },
@@ -497,7 +514,9 @@ export const praepositionenCombo = [
       { combo: "überreden zu", ex: "Ich möchte ihn zum Mitkommen überreden." },
       { combo: "sich entschließen zu", ex: "Ich habe mich zur Abreise entschlossen." },
       { combo: "zählen zu", ex: "Julius Caesar zählt zu den bekanntesten Politikern der Weltgeschichte." },
-      { combo: "es kommt zu", ex: "Nach dem Fußballspiel kam es zu Krawallen." }
+      { combo: "es kommt zu", ex: "Nach dem Fußballspiel kam es zu Krawallen." },
+      { combo: "stoßen zu", ex: "Nach der Wanderung bin ich wieder zu meiner Reisegruppe gestoßen." },
+      { combo: "halten zu", ex: "Warum hältst du immer noch zu ihm?" }
     ],
     adj: [
       { combo: "berechtigt zu", ex: "Herr Wagner war zur Einlösung des Schecks nicht berechtigt." },

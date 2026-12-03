@@ -1,0 +1,5860 @@
+{
+  "revision": "bd2d83d50ce73a71b603687b6a87525b967a50d956c62544efa1b9944508793f",
+  "words": {
+    "verb/ausmachen": {
+      "family": [
+        "verb/blaumachen",
+        "verb/sich%20bezahlt%20machen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [
+          {
+            "id": "verb/absprechen",
+            "sense": 1
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/anfassen": {
+      "family": [
+        "verb/auffassen",
+        "verb/sich%20mit%20etwas%20befassen",
+        "verb/verfassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/greifen": {
+      "family": [
+        "verb/begreifen",
+        "wortgruppe/etwas%20aufgreifen",
+        "verb/jemanden%20aufgreifen",
+        "verb/durchgreifen",
+        "verb/angreifen",
+        "verb/eingreifen",
+        "verb/ergreifen",
+        "verb/zugreifen",
+        "verb/%C3%BCbergreifen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "weitere/deren": {
+      "family": [],
+      "synonyms": [
+        [],
+        [
+          {
+            "id": "weitere/derer",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "weitere/derer": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/deren",
+            "sense": 1
+          }
+        ]
+      ]
+    },
+    "wortgruppe/einen%20Unfall%20bauen": {
+      "family": [
+        "verb/entfallen",
+        "wortgruppe/Das%20ist%20nicht%20mein%20Fall"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/jemandem%20hinten%20reinfahren": {
+      "family": [
+        "verb/jemandem%20drauffahren"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/jemandem%20drauffahren",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/jemandem%20drauffahren": {
+      "family": [
+        "verb/jemandem%20hinten%20reinfahren"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/jemandem%20hinten%20reinfahren",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/abpassen": {
+      "family": [
+        "verb/anpassen",
+        "verb/passen",
+        "verb/verpassen",
+        "verb/zu%20jemandem%20oder%20etwas%20passen",
+        "wortgruppe/passen%20wie%20angegossen",
+        "verb/aufpassen",
+        "verb/hinpassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/verpassen": {
+      "family": [
+        "verb/abpassen",
+        "verb/anpassen",
+        "verb/passen",
+        "verb/zu%20jemandem%20oder%20etwas%20passen",
+        "wortgruppe/passen%20wie%20angegossen",
+        "verb/aufpassen",
+        "verb/hinpassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/anpassen": {
+      "family": [
+        "verb/abpassen",
+        "verb/passen",
+        "verb/verpassen",
+        "verb/zu%20jemandem%20oder%20etwas%20passen",
+        "wortgruppe/passen%20wie%20angegossen",
+        "verb/aufpassen",
+        "verb/hinpassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/abschlie%C3%9Fen": {
+      "family": [
+        "verb/anschlie%C3%9Fen",
+        "verb/beschlie%C3%9Fen",
+        "verb/einschlie%C3%9Fen",
+        "verb/verschlie%C3%9Fen",
+        "verb/sich%20einer%20Sache%20verschlie%C3%9Fen",
+        "verb/sich%20entschlie%C3%9Fen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/anschlie%C3%9Fen": {
+      "family": [
+        "verb/abschlie%C3%9Fen",
+        "verb/beschlie%C3%9Fen",
+        "verb/einschlie%C3%9Fen",
+        "verb/verschlie%C3%9Fen",
+        "verb/sich%20einer%20Sache%20verschlie%C3%9Fen",
+        "verb/sich%20entschlie%C3%9Fen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "wortgruppe/gerade%20eben": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/eben",
+            "sense": 1
+          },
+          {
+            "id": "weitere/gerade",
+            "sense": 1
+          }
+        ]
+      ]
+    },
+    "weitere/letztens": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/neulich",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "weitere/neulich": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/letztens",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/vor%20Kurzem": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/vor%20kurzer%20Zeit",
+            "sense": 0
+          },
+          {
+            "id": "weitere/k%C3%BCrzlich",
+            "sense": 0
+          },
+          {
+            "id": "weitere/j%C3%BCngst",
+            "sense": 0
+          },
+          {
+            "id": "weitere/unl%C3%A4ngst",
+            "sense": 0
+          },
+          {
+            "id": "wortgruppe/vor%20nicht%20allzu%20langer%20Zeit",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/vor%20nicht%20allzu%20langer%20Zeit": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/vor%20Kurzem",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/vor%20kurzer%20Zeit": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/vor%20Kurzem",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "weitere/k%C3%BCrzlich": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/vor%20Kurzem",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "weitere/j%C3%BCngst": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/vor%20Kurzem",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "weitere/unl%C3%A4ngst": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/vor%20Kurzem",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/Das%20ist%20nicht%20mein%20Fall": {
+      "family": [
+        "wortgruppe/einen%20Unfall%20bauen",
+        "verb/entfallen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/zurechtkommen": {
+      "family": [
+        "verb/entgegenkommen",
+        "verb/umkommen",
+        "wortgruppe/nicht%20drauf%20kommen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/aufbewahren": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/verwahren",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/verwahren": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/aufbewahren",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/blaumachen": {
+      "family": [
+        "verb/ausmachen",
+        "verb/sich%20bezahlt%20machen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/unterzeichnen": {
+      "family": [
+        "verb/auszeichnen",
+        "verb/abzeichnen",
+        "verb/sich%20durch%20etwas%20auszeichnen",
+        "verb/gegenzeichnen",
+        "verb/aufzeichnen",
+        "verb/einzeichnen",
+        "verb/bezeichnen",
+        "verb/verzeichnen",
+        "verb/sich%20verzeichnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/auszeichnen": {
+      "family": [
+        "verb/unterzeichnen",
+        "verb/abzeichnen",
+        "verb/sich%20durch%20etwas%20auszeichnen",
+        "verb/gegenzeichnen",
+        "verb/aufzeichnen",
+        "verb/einzeichnen",
+        "verb/bezeichnen",
+        "verb/verzeichnen",
+        "verb/sich%20verzeichnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/abzeichnen": {
+      "family": [
+        "verb/unterzeichnen",
+        "verb/auszeichnen",
+        "verb/sich%20durch%20etwas%20auszeichnen",
+        "verb/gegenzeichnen",
+        "verb/aufzeichnen",
+        "verb/einzeichnen",
+        "verb/bezeichnen",
+        "verb/verzeichnen",
+        "verb/sich%20verzeichnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20durch%20etwas%20auszeichnen": {
+      "family": [
+        "verb/unterzeichnen",
+        "verb/auszeichnen",
+        "verb/abzeichnen",
+        "verb/gegenzeichnen",
+        "verb/aufzeichnen",
+        "verb/einzeichnen",
+        "verb/bezeichnen",
+        "verb/verzeichnen",
+        "verb/sich%20verzeichnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "weitere/erst": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/vorher",
+            "sense": 0
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/wischen": {
+      "family": [
+        "verb/aufwischen",
+        "verb/wegwischen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/wegwischen": {
+      "family": [
+        "verb/aufwischen",
+        "verb/wischen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/aufwischen": {
+      "family": [
+        "verb/wegwischen",
+        "verb/wischen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/umrei%C3%9Fen": {
+      "family": [
+        "verb/einrei%C3%9Fen",
+        "verb/etwas%20abrei%C3%9Fen",
+        "verb/etwas%20verrei%C3%9Fen",
+        "verb/herausrei%C3%9Fen",
+        "verb/rausrei%C3%9Fen",
+        "verb/zerrei%C3%9Fen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/%C3%BCberziehen": {
+      "family": [
+        "verb/f%C3%BCr%20jemanden%20oder%20etwas%20gelten",
+        "wortgruppe/es%20zieht%20sich%20zu",
+        "wortgruppe/jemanden%20aufziehen",
+        "verb/unterziehen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/umstellen": {
+      "family": [
+        "verb/blo%C3%9Fstellen",
+        "verb/einstellen",
+        "verb/erstellen",
+        "wortgruppe/etwas%20in%20Abrede%20stellen",
+        "verb/herstellen",
+        "verb/sich%20auf%20etwas%20einstellen",
+        "wortgruppe/sich%20dumm%20anstellen",
+        "verb/unterstellen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/f%C3%BCr%20jemanden%20oder%20etwas%20gelten": {
+      "family": [
+        "wortgruppe/es%20zieht%20sich%20zu",
+        "wortgruppe/jemanden%20aufziehen",
+        "verb/%C3%BCberziehen",
+        "verb/unterziehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "weitere/zuliebe": {
+      "family": [
+        "weitere/mir%20zuliebe"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "weitere/entsprechend": {
+      "family": [
+        "verb/absprechen",
+        "wortgruppe/hoch%20und%20heilig%20versprechen",
+        "wortgruppe/zur%20Sprache%20bringen",
+        "wortgruppe/zur%20Sprache%20kommen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/entgegenkommen": {
+      "family": [
+        "verb/umkommen",
+        "verb/zurechtkommen",
+        "wortgruppe/nicht%20drauf%20kommen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/sich%20durchsetzen": {
+      "family": [
+        "verb/%C3%BCbersetzen",
+        "verb/absetzen",
+        "verb/ansetzen",
+        "verb/aussetzen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/ansetzen": {
+      "family": [
+        "verb/%C3%BCbersetzen",
+        "verb/absetzen",
+        "verb/aussetzen",
+        "verb/sich%20durchsetzen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/blo%C3%9Fstellen": {
+      "family": [
+        "verb/einstellen",
+        "verb/erstellen",
+        "wortgruppe/etwas%20in%20Abrede%20stellen",
+        "verb/herstellen",
+        "verb/sich%20auf%20etwas%20einstellen",
+        "wortgruppe/sich%20dumm%20anstellen",
+        "verb/umstellen",
+        "verb/unterstellen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/erstellen": {
+      "family": [
+        "verb/blo%C3%9Fstellen",
+        "verb/einstellen",
+        "wortgruppe/etwas%20in%20Abrede%20stellen",
+        "verb/herstellen",
+        "verb/sich%20auf%20etwas%20einstellen",
+        "wortgruppe/sich%20dumm%20anstellen",
+        "verb/umstellen",
+        "verb/unterstellen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/anlegen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/herstellen": {
+      "family": [
+        "verb/blo%C3%9Fstellen",
+        "verb/einstellen",
+        "verb/erstellen",
+        "wortgruppe/etwas%20in%20Abrede%20stellen",
+        "verb/sich%20auf%20etwas%20einstellen",
+        "wortgruppe/sich%20dumm%20anstellen",
+        "verb/umstellen",
+        "verb/unterstellen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/jemandem%20blutet%20das%20Herz": {
+      "family": [
+        "wortgruppe/jemandem%20f%C3%A4llt%20ein%20Stein%20vom%20Herzen",
+        "wortgruppe/jemandem%20geht%20das%20Herz%20auf"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/jemandem%20geht%20das%20Herz%20auf": {
+      "family": [
+        "wortgruppe/jemandem%20blutet%20das%20Herz",
+        "wortgruppe/jemandem%20f%C3%A4llt%20ein%20Stein%20vom%20Herzen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/jemandem%20f%C3%A4llt%20ein%20Stein%20vom%20Herzen": {
+      "family": [
+        "wortgruppe/jemandem%20blutet%20das%20Herz",
+        "wortgruppe/jemandem%20geht%20das%20Herz%20auf"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/einreden": {
+      "family": [
+        "verb/mitreden",
+        "verb/auf%20jemanden%20einreden",
+        "verb/sich%20etwas%20einreden",
+        "verb/ausreden",
+        "verb/sich%20herausreden",
+        "verb/kleinreden",
+        "verb/schlechtreden",
+        "wortgruppe/nicht%20mitreden%20k%C3%B6nnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/mitreden": {
+      "family": [
+        "verb/einreden",
+        "verb/auf%20jemanden%20einreden",
+        "verb/sich%20etwas%20einreden",
+        "verb/ausreden",
+        "verb/sich%20herausreden",
+        "verb/kleinreden",
+        "verb/schlechtreden",
+        "wortgruppe/nicht%20mitreden%20k%C3%B6nnen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/auf%20jemanden%20einreden": {
+      "family": [
+        "verb/einreden",
+        "verb/mitreden",
+        "verb/sich%20etwas%20einreden",
+        "verb/ausreden",
+        "verb/sich%20herausreden",
+        "verb/kleinreden",
+        "verb/schlechtreden",
+        "wortgruppe/nicht%20mitreden%20k%C3%B6nnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20etwas%20einreden": {
+      "family": [
+        "verb/einreden",
+        "verb/mitreden",
+        "verb/auf%20jemanden%20einreden",
+        "verb/ausreden",
+        "verb/sich%20herausreden",
+        "verb/kleinreden",
+        "verb/schlechtreden",
+        "wortgruppe/nicht%20mitreden%20k%C3%B6nnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/vorsehen": {
+      "family": [
+        "verb/aussehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/aussehen": {
+      "family": [
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/eingehen": {
+      "family": [
+        "verb/%C3%BCbergehen",
+        "verb/angehen",
+        "verb/auf%20etwas%20eingehen",
+        "verb/glattgehen",
+        "verb/in%20sich%20gehen",
+        "verb/klargehen",
+        "verb/nahegehen",
+        "wortgruppe/etwas%20mitgehen%20lassen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/auf%20etwas%20eingehen": {
+      "family": [
+        "verb/%C3%BCbergehen",
+        "verb/angehen",
+        "verb/eingehen",
+        "verb/glattgehen",
+        "verb/in%20sich%20gehen",
+        "verb/klargehen",
+        "verb/nahegehen",
+        "wortgruppe/etwas%20mitgehen%20lassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/jemanden%20vertreten": {
+      "family": [
+        "verb/betreten",
+        "verb/eintreten",
+        "wortgruppe/in%20Kraft%20treten",
+        "verb/k%C3%BCrzertreten"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/f%C3%BCr%20jemanden%20einspringen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/f%C3%BCr%20jemanden%20einspringen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/jemanden%20vertreten",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/nachdenken": {
+      "family": [
+        "verb/ausdenken",
+        "verb/wegdenken",
+        "verb/gedenken",
+        "verb/bedenken",
+        "verb/umdenken",
+        "verb/andenken",
+        "verb/durchdenken",
+        "verb/%C3%BCberdenken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/wegdenken": {
+      "family": [
+        "verb/ausdenken",
+        "verb/nachdenken",
+        "verb/gedenken",
+        "verb/bedenken",
+        "verb/umdenken",
+        "verb/andenken",
+        "verb/durchdenken",
+        "verb/%C3%BCberdenken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/ausdenken": {
+      "family": [
+        "verb/nachdenken",
+        "verb/wegdenken",
+        "verb/gedenken",
+        "verb/bedenken",
+        "verb/umdenken",
+        "verb/andenken",
+        "verb/durchdenken",
+        "verb/%C3%BCberdenken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/Platz%20nehmen": {
+      "family": [
+        "verb/sich%20einer%20Sache%20annehmen",
+        "verb/wahrnehmen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/laden": {
+      "family": [
+        "verb/abladen",
+        "verb/ausladen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/abladen": {
+      "family": [
+        "verb/ausladen",
+        "verb/laden"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/ausladen": {
+      "family": [
+        "verb/abladen",
+        "verb/laden"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/etwas%20aufgreifen": {
+      "family": [
+        "verb/begreifen",
+        "verb/greifen",
+        "verb/jemanden%20aufgreifen",
+        "verb/durchgreifen",
+        "verb/angreifen",
+        "verb/eingreifen",
+        "verb/ergreifen",
+        "verb/zugreifen",
+        "verb/%C3%BCbergreifen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/begreifen": {
+      "family": [
+        "verb/greifen",
+        "wortgruppe/etwas%20aufgreifen",
+        "verb/jemanden%20aufgreifen",
+        "verb/durchgreifen",
+        "verb/angreifen",
+        "verb/eingreifen",
+        "verb/ergreifen",
+        "verb/zugreifen",
+        "verb/%C3%BCbergreifen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "weitere/mir%20zuliebe": {
+      "family": [
+        "weitere/zuliebe"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/%C3%BCbergehen": {
+      "family": [
+        "verb/angehen",
+        "verb/auf%20etwas%20eingehen",
+        "verb/eingehen",
+        "verb/glattgehen",
+        "verb/in%20sich%20gehen",
+        "verb/klargehen",
+        "verb/nahegehen",
+        "wortgruppe/etwas%20mitgehen%20lassen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/umschreiben": {
+      "family": [
+        "verb/abschreiben",
+        "verb/aufschreiben",
+        "verb/unterschreiben",
+        "verb/krankschreiben",
+        "verb/%C3%BCberschreiben",
+        "verb/gutschreiben",
+        "verb/verschreiben",
+        "verb/sich%20verschreiben",
+        "verb/sich%20einer%20Sache%20verschreiben",
+        "verb/anschreiben",
+        "verb/zuschreiben"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/unterstellen": {
+      "family": [
+        "verb/blo%C3%9Fstellen",
+        "verb/einstellen",
+        "verb/erstellen",
+        "wortgruppe/etwas%20in%20Abrede%20stellen",
+        "verb/herstellen",
+        "verb/sich%20auf%20etwas%20einstellen",
+        "wortgruppe/sich%20dumm%20anstellen",
+        "verb/umstellen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/erlauben": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/jemanden%20etwas%20tun%20lassen",
+            "sense": 0
+          },
+          {
+            "id": "wortgruppe/gr%C3%BCnes%20Licht%20geben",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/abstreiten": {
+      "family": [
+        "verb/bestreiten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/bestreiten": {
+      "family": [
+        "verb/abstreiten"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "wortgruppe/gr%C3%BCnes%20Licht%20geben": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/erlauben",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/gegenlesen": {
+      "family": [
+        "adjektiv/belesen",
+        "verb/ablesen",
+        "verb/lesen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/ablesen": {
+      "family": [
+        "adjektiv/belesen",
+        "verb/gegenlesen",
+        "verb/lesen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/gestehen": {
+      "family": [
+        "verb/stehenlassen",
+        "wortgruppe/auf%20etwas%20bestehen",
+        "wortgruppe/bestehen%20aus",
+        "wortgruppe/jemandem%20nicht%20in%20den%20Kopf%20gehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20abspielen": {
+      "family": [
+        "verb/durchspielen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/durchspielen": {
+      "family": [
+        "verb/sich%20abspielen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "wortgruppe/in%20null%20Komma%20nichts": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/ruckzuck",
+            "sense": 0
+          },
+          {
+            "id": "weitere/ratzfatz",
+            "sense": 0
+          },
+          {
+            "id": "wortgruppe/im%20Handumdrehen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/klargehen": {
+      "family": [
+        "verb/%C3%BCbergehen",
+        "verb/angehen",
+        "verb/auf%20etwas%20eingehen",
+        "verb/eingehen",
+        "verb/glattgehen",
+        "verb/in%20sich%20gehen",
+        "verb/nahegehen",
+        "wortgruppe/etwas%20mitgehen%20lassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/angehen": {
+      "family": [
+        "verb/%C3%BCbergehen",
+        "verb/auf%20etwas%20eingehen",
+        "verb/eingehen",
+        "verb/glattgehen",
+        "verb/in%20sich%20gehen",
+        "verb/klargehen",
+        "verb/nahegehen",
+        "wortgruppe/etwas%20mitgehen%20lassen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "weitere/vorher": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/davor",
+            "sense": 0
+          },
+          {
+            "id": "weitere/erst",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "weitere/davor": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/vorher",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/beilegen": {
+      "family": [
+        "adjektiv/%C3%BCberlegen%20sein",
+        "verb/anlegen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/vorleben": {
+      "family": [
+        "verb/beleben",
+        "verb/erleben",
+        "verb/ausleben",
+        "verb/durchleben",
+        "verb/sich%20einleben",
+        "verb/%C3%BCberleben",
+        "verb/sich%20%C3%BCberleben",
+        "verb/zusammenleben",
+        "verb/sich%20auseinanderleben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/beleben": {
+      "family": [
+        "verb/vorleben",
+        "verb/erleben",
+        "verb/ausleben",
+        "verb/durchleben",
+        "verb/sich%20einleben",
+        "verb/%C3%BCberleben",
+        "verb/sich%20%C3%BCberleben",
+        "verb/zusammenleben",
+        "verb/sich%20auseinanderleben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/erleben": {
+      "family": [
+        "verb/vorleben",
+        "verb/beleben",
+        "verb/ausleben",
+        "verb/durchleben",
+        "verb/sich%20einleben",
+        "verb/%C3%BCberleben",
+        "verb/sich%20%C3%BCberleben",
+        "verb/zusammenleben",
+        "verb/sich%20auseinanderleben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/passen%20wie%20angegossen": {
+      "family": [
+        "verb/abpassen",
+        "verb/anpassen",
+        "verb/passen",
+        "verb/verpassen",
+        "verb/zu%20jemandem%20oder%20etwas%20passen",
+        "verb/aufpassen",
+        "verb/hinpassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/abh%C3%B6ren": {
+      "family": [
+        "verb/verh%C3%B6ren",
+        "verb/heraush%C3%B6ren",
+        "verb/sich%20etwas%20anh%C3%B6ren",
+        "verb/jemandem%20etwas%20anh%C3%B6ren",
+        "verb/%C3%BCberh%C3%B6ren",
+        "verb/hinh%C3%B6ren",
+        "verb/wegh%C3%B6ren",
+        "verb/zuh%C3%B6ren",
+        "verb/sich%20umh%C3%B6ren"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/aussetzen": {
+      "family": [
+        "verb/%C3%BCbersetzen",
+        "verb/absetzen",
+        "verb/ansetzen",
+        "verb/sich%20durchsetzen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "nomen/Arbeitnehmer": {
+      "family": [
+        "nomen/Mitarbeiter",
+        "verb/abarbeiten",
+        "verb/ausarbeiten",
+        "verb/zuarbeiten",
+        "wortgruppe/auf%20der%20Arbeit",
+        "wortgruppe/bei%20der%20Arbeit",
+        "wortgruppe/zur%20Arbeit"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "nomen/Mitarbeiter": {
+      "family": [
+        "nomen/Arbeitnehmer",
+        "verb/abarbeiten",
+        "verb/ausarbeiten",
+        "verb/zuarbeiten",
+        "wortgruppe/auf%20der%20Arbeit",
+        "wortgruppe/bei%20der%20Arbeit",
+        "wortgruppe/zur%20Arbeit"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/ausschlagen": {
+      "family": [
+        "verb/aufschlagen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/aufschlagen": {
+      "family": [
+        "verb/ausschlagen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/k%C3%BCrzertreten": {
+      "family": [
+        "verb/betreten",
+        "verb/eintreten",
+        "wortgruppe/in%20Kraft%20treten",
+        "verb/jemanden%20vertreten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/in%20Kraft%20treten": {
+      "family": [
+        "verb/betreten",
+        "verb/eintreten",
+        "verb/jemanden%20vertreten",
+        "verb/k%C3%BCrzertreten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/durchbrechen": {
+      "family": [
+        "verb/abbrechen",
+        "verb/zerbrechen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/%C3%BCbersetzen": {
+      "family": [
+        "verb/absetzen",
+        "verb/ansetzen",
+        "verb/aussetzen",
+        "verb/sich%20durchsetzen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/unterziehen": {
+      "family": [
+        "verb/f%C3%BCr%20jemanden%20oder%20etwas%20gelten",
+        "wortgruppe/es%20zieht%20sich%20zu",
+        "wortgruppe/jemanden%20aufziehen",
+        "verb/%C3%BCberziehen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/sich%20auskennen": {
+      "family": [
+        "verb/sich%20zu%20etwas%20bekennen",
+        "verb/anerkennen",
+        "verb/wiedererkennen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20zu%20etwas%20bekennen": {
+      "family": [
+        "verb/sich%20auskennen",
+        "verb/anerkennen",
+        "verb/wiedererkennen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/etwas%20in%20Abrede%20stellen": {
+      "family": [
+        "verb/blo%C3%9Fstellen",
+        "verb/einstellen",
+        "verb/erstellen",
+        "verb/herstellen",
+        "verb/sich%20auf%20etwas%20einstellen",
+        "wortgruppe/sich%20dumm%20anstellen",
+        "verb/umstellen",
+        "verb/unterstellen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/mitteilsam": {
+      "family": [
+        "verb/aufteilen",
+        "verb/teilen",
+        "wortgruppe/jemanden%20etwas%20tun%20lassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/saftige%20Rechnung": {
+      "family": [
+        "verb/ausrechnen",
+        "verb/berechnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/rot%20sehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "weitere/allm%C3%A4hlich": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/nach%20und%20nach",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/beschlie%C3%9Fen": {
+      "family": [
+        "verb/abschlie%C3%9Fen",
+        "verb/anschlie%C3%9Fen",
+        "verb/einschlie%C3%9Fen",
+        "verb/verschlie%C3%9Fen",
+        "verb/sich%20einer%20Sache%20verschlie%C3%9Fen",
+        "verb/sich%20entschlie%C3%9Fen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/im%20Handumdrehen": {
+      "family": [
+        "wortgruppe/den%20Dreh%20raushaben"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/ruckzuck",
+            "sense": 0
+          },
+          {
+            "id": "weitere/ratzfatz",
+            "sense": 0
+          },
+          {
+            "id": "wortgruppe/in%20null%20Komma%20nichts",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/sich%20einer%20Sache%20annehmen": {
+      "family": [
+        "verb/Platz%20nehmen",
+        "verb/wahrnehmen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/absprechen": {
+      "family": [
+        "wortgruppe/hoch%20und%20heilig%20versprechen",
+        "weitere/entsprechend",
+        "wortgruppe/zur%20Sprache%20bringen",
+        "wortgruppe/zur%20Sprache%20kommen"
+      ],
+      "synonyms": [
+        [],
+        [
+          {
+            "id": "verb/ausmachen",
+            "sense": 2
+          }
+        ]
+      ]
+    },
+    "wortgruppe/sich%20dumm%20anstellen": {
+      "family": [
+        "verb/blo%C3%9Fstellen",
+        "verb/einstellen",
+        "verb/erstellen",
+        "wortgruppe/etwas%20in%20Abrede%20stellen",
+        "verb/herstellen",
+        "verb/sich%20auf%20etwas%20einstellen",
+        "verb/umstellen",
+        "verb/unterstellen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/abrichten": {
+      "family": [
+        "verb/anrichten",
+        "verb/zurichten",
+        "verb/errichten",
+        "verb/aufrichten",
+        "verb/einrichten",
+        "verb/es%20einrichten",
+        "verb/entrichten",
+        "verb/ausrichten",
+        "verb/berichten",
+        "verb/herrichten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/anrichten": {
+      "family": [
+        "verb/abrichten",
+        "verb/zurichten",
+        "verb/errichten",
+        "verb/aufrichten",
+        "verb/einrichten",
+        "verb/es%20einrichten",
+        "verb/entrichten",
+        "verb/ausrichten",
+        "verb/berichten",
+        "verb/herrichten"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/ausrechnen": {
+      "family": [
+        "verb/berechnen",
+        "wortgruppe/saftige%20Rechnung"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/berechnen": {
+      "family": [
+        "verb/ausrechnen",
+        "wortgruppe/saftige%20Rechnung"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/abbrechen": {
+      "family": [
+        "verb/durchbrechen",
+        "verb/zerbrechen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/zerbrechen": {
+      "family": [
+        "verb/abbrechen",
+        "verb/durchbrechen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "wortgruppe/alt%20aussehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/nicht%20in%20der%20Stimmung%20f%C3%BCr%20etwas%20sein": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/jemandem%20ist%20nicht%20nach%20etwas%20zumute",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/jemandem%20ist%20nicht%20nach%20etwas%20zumute": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/nicht%20in%20der%20Stimmung%20f%C3%BCr%20etwas%20sein",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "adjektiv/abf%C3%A4llig": {
+      "family": [
+        "adjektiv/beif%C3%A4llig",
+        "adjektiv/auff%C3%A4llig",
+        "adjektiv/hinf%C3%A4llig",
+        "adjektiv/%C3%BCberf%C3%A4llig",
+        "adjektiv/zuf%C3%A4llig",
+        "adjektiv/anf%C3%A4llig",
+        "adjektiv/f%C3%A4llig"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/beif%C3%A4llig": {
+      "family": [
+        "adjektiv/abf%C3%A4llig",
+        "adjektiv/auff%C3%A4llig",
+        "adjektiv/hinf%C3%A4llig",
+        "adjektiv/%C3%BCberf%C3%A4llig",
+        "adjektiv/zuf%C3%A4llig",
+        "adjektiv/anf%C3%A4llig",
+        "adjektiv/f%C3%A4llig"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/sich%20lassen%20%2B%20Infinitiv": {
+      "family": [
+        "verb/kaltlassen",
+        "verb/nachlassen",
+        "wortgruppe/etwas%20machen%20lassen",
+        "wortgruppe/jemanden%20etwas%20tun%20lassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/jemandem%20nicht%20in%20den%20Kopf%20gehen": {
+      "family": [
+        "verb/gestehen",
+        "verb/stehenlassen",
+        "wortgruppe/auf%20etwas%20bestehen",
+        "wortgruppe/bestehen%20aus"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/schmerzlich": {
+      "family": [
+        "adjektiv/schmerzhaft"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/schmerzhaft": {
+      "family": [
+        "adjektiv/schmerzlich"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "weitere/eben": {
+      "family": [],
+      "synonyms": [
+        [],
+        [
+          {
+            "id": "weitere/gerade",
+            "sense": 1
+          },
+          {
+            "id": "wortgruppe/gerade%20eben",
+            "sense": 0
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "weitere/um%20die": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/rund",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "weitere/rund": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/um%20die",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "weitere/fast": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/beinahe",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "weitere/beinahe": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/fast",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/in%20sich%20gehen": {
+      "family": [
+        "verb/%C3%BCbergehen",
+        "verb/angehen",
+        "verb/auf%20etwas%20eingehen",
+        "verb/eingehen",
+        "verb/glattgehen",
+        "verb/klargehen",
+        "verb/nahegehen",
+        "wortgruppe/etwas%20mitgehen%20lassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "weitere/obschon": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/obgleich",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "weitere/obgleich": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/obschon",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/den%20Dreh%20raushaben": {
+      "family": [
+        "wortgruppe/im%20Handumdrehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/etwas%20abrei%C3%9Fen": {
+      "family": [
+        "verb/einrei%C3%9Fen",
+        "verb/etwas%20verrei%C3%9Fen",
+        "verb/herausrei%C3%9Fen",
+        "verb/rausrei%C3%9Fen",
+        "verb/umrei%C3%9Fen",
+        "verb/zerrei%C3%9Fen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/einrei%C3%9Fen": {
+      "family": [
+        "verb/etwas%20abrei%C3%9Fen",
+        "verb/etwas%20verrei%C3%9Fen",
+        "verb/herausrei%C3%9Fen",
+        "verb/rausrei%C3%9Fen",
+        "verb/umrei%C3%9Fen",
+        "verb/zerrei%C3%9Fen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/herausrei%C3%9Fen": {
+      "family": [
+        "verb/einrei%C3%9Fen",
+        "verb/etwas%20abrei%C3%9Fen",
+        "verb/etwas%20verrei%C3%9Fen",
+        "verb/rausrei%C3%9Fen",
+        "verb/umrei%C3%9Fen",
+        "verb/zerrei%C3%9Fen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/rausrei%C3%9Fen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/rausrei%C3%9Fen": {
+      "family": [
+        "verb/einrei%C3%9Fen",
+        "verb/etwas%20abrei%C3%9Fen",
+        "verb/etwas%20verrei%C3%9Fen",
+        "verb/herausrei%C3%9Fen",
+        "verb/umrei%C3%9Fen",
+        "verb/zerrei%C3%9Fen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/herausrei%C3%9Fen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/etwas%20verrei%C3%9Fen": {
+      "family": [
+        "wortgruppe/das%20Lenkrad%20verrei%C3%9Fen",
+        "verb/einrei%C3%9Fen",
+        "verb/etwas%20abrei%C3%9Fen",
+        "verb/herausrei%C3%9Fen",
+        "verb/rausrei%C3%9Fen",
+        "verb/umrei%C3%9Fen",
+        "verb/zerrei%C3%9Fen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/zerrei%C3%9Fen": {
+      "family": [
+        "verb/einrei%C3%9Fen",
+        "verb/etwas%20abrei%C3%9Fen",
+        "verb/etwas%20verrei%C3%9Fen",
+        "verb/herausrei%C3%9Fen",
+        "verb/rausrei%C3%9Fen",
+        "verb/umrei%C3%9Fen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/das%20Lenkrad%20verrei%C3%9Fen": {
+      "family": [
+        "verb/etwas%20verrei%C3%9Fen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/aufhalten": {
+      "family": [
+        "verb/anhalten",
+        "verb/abhalten",
+        "verb/zur%C3%BCckhalten"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/anhalten": {
+      "family": [
+        "verb/aufhalten",
+        "verb/abhalten",
+        "verb/zur%C3%BCckhalten"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/abhalten": {
+      "family": [
+        "verb/anhalten",
+        "verb/aufhalten",
+        "verb/zur%C3%BCckhalten"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/zur%C3%BCckhalten": {
+      "family": [
+        "verb/anhalten",
+        "verb/aufhalten",
+        "verb/abhalten"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "wortgruppe/etwas%20machen%20lassen": {
+      "family": [
+        "verb/auftragen",
+        "verb/kaltlassen",
+        "verb/nachlassen",
+        "wortgruppe/sich%20lassen%20%2B%20Infinitiv",
+        "wortgruppe/jemanden%20etwas%20tun%20lassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/jemanden%20etwas%20tun%20lassen": {
+      "family": [
+        "adjektiv/mitteilsam",
+        "verb/aufteilen",
+        "verb/teilen",
+        "verb/kaltlassen",
+        "verb/nachlassen",
+        "wortgruppe/sich%20lassen%20%2B%20Infinitiv",
+        "wortgruppe/etwas%20machen%20lassen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/erlauben",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/aufschreiben": {
+      "family": [
+        "verb/abschreiben",
+        "verb/unterschreiben",
+        "verb/umschreiben",
+        "verb/krankschreiben",
+        "verb/%C3%BCberschreiben",
+        "verb/gutschreiben",
+        "verb/verschreiben",
+        "verb/sich%20verschreiben",
+        "verb/sich%20einer%20Sache%20verschreiben",
+        "verb/anschreiben",
+        "verb/zuschreiben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/unterschreiben": {
+      "family": [
+        "verb/abschreiben",
+        "verb/aufschreiben",
+        "verb/umschreiben",
+        "verb/krankschreiben",
+        "verb/%C3%BCberschreiben",
+        "verb/gutschreiben",
+        "verb/verschreiben",
+        "verb/sich%20verschreiben",
+        "verb/sich%20einer%20Sache%20verschreiben",
+        "verb/anschreiben",
+        "verb/zuschreiben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/abschreiben": {
+      "family": [
+        "verb/aufschreiben",
+        "verb/unterschreiben",
+        "verb/umschreiben",
+        "verb/krankschreiben",
+        "verb/%C3%BCberschreiben",
+        "verb/gutschreiben",
+        "verb/verschreiben",
+        "verb/sich%20verschreiben",
+        "verb/sich%20einer%20Sache%20verschreiben",
+        "verb/anschreiben",
+        "verb/zuschreiben"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/sich%20durchfragen": {
+      "family": [
+        "adjektiv/%C3%BCberfragt%20sein",
+        "verb/abfragen",
+        "verb/ausfragen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/abfragen": {
+      "family": [
+        "adjektiv/%C3%BCberfragt%20sein",
+        "verb/ausfragen",
+        "verb/sich%20durchfragen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/ausfragen": {
+      "family": [
+        "adjektiv/%C3%BCberfragt%20sein",
+        "verb/abfragen",
+        "verb/sich%20durchfragen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/bestehen%20aus": {
+      "family": [
+        "verb/gestehen",
+        "verb/stehenlassen",
+        "wortgruppe/auf%20etwas%20bestehen",
+        "wortgruppe/jemandem%20nicht%20in%20den%20Kopf%20gehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/auf%20etwas%20bestehen": {
+      "family": [
+        "verb/gestehen",
+        "verb/stehenlassen",
+        "wortgruppe/bestehen%20aus",
+        "wortgruppe/jemandem%20nicht%20in%20den%20Kopf%20gehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/%C3%BCberlegen%20sein": {
+      "family": [
+        "verb/anlegen",
+        "verb/beilegen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/rutschen": {
+      "family": [
+        "verb/ausrutschen",
+        "verb/verrutschen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/ausrutschen": {
+      "family": [
+        "verb/rutschen",
+        "verb/verrutschen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/verrutschen": {
+      "family": [
+        "verb/ausrutschen",
+        "verb/rutschen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/verfassen": {
+      "family": [
+        "verb/anfassen",
+        "verb/auffassen",
+        "verb/sich%20mit%20etwas%20befassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/hoch%20und%20heilig%20versprechen": {
+      "family": [
+        "verb/absprechen",
+        "weitere/entsprechend",
+        "wortgruppe/zur%20Sprache%20bringen",
+        "wortgruppe/zur%20Sprache%20kommen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/einstellen": {
+      "family": [
+        "verb/blo%C3%9Fstellen",
+        "verb/erstellen",
+        "wortgruppe/etwas%20in%20Abrede%20stellen",
+        "verb/herstellen",
+        "verb/sich%20auf%20etwas%20einstellen",
+        "wortgruppe/sich%20dumm%20anstellen",
+        "verb/umstellen",
+        "verb/unterstellen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/sich%20auf%20etwas%20einstellen": {
+      "family": [
+        "verb/blo%C3%9Fstellen",
+        "verb/einstellen",
+        "verb/erstellen",
+        "wortgruppe/etwas%20in%20Abrede%20stellen",
+        "verb/herstellen",
+        "wortgruppe/sich%20dumm%20anstellen",
+        "verb/umstellen",
+        "verb/unterstellen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/ums%20Leben%20kommen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/umkommen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/umkommen": {
+      "family": [
+        "verb/entgegenkommen",
+        "verb/zurechtkommen",
+        "wortgruppe/nicht%20drauf%20kommen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/ums%20Leben%20kommen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/wahrnehmen": {
+      "family": [
+        "verb/Platz%20nehmen",
+        "verb/sich%20einer%20Sache%20annehmen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/stimmen": {
+      "family": [
+        "verb/abstimmen",
+        "verb/sich%20abstimmen",
+        "verb/%C3%BCberstimmen",
+        "verb/%C3%BCbereinstimmen",
+        "verb/bestimmen",
+        "wortgruppe/bestimmt%20sein",
+        "verb/zustimmen",
+        "verb/umstimmen",
+        "verb/anstimmen",
+        "verb/einstimmen",
+        "verb/sich%20einstimmen",
+        "verb/verstimmen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/auffassen": {
+      "family": [
+        "verb/anfassen",
+        "verb/sich%20mit%20etwas%20befassen",
+        "verb/verfassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20mit%20etwas%20befassen": {
+      "family": [
+        "verb/anfassen",
+        "verb/auffassen",
+        "verb/verfassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/absagen": {
+      "family": [
+        "verb/ansagen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/ansagen": {
+      "family": [
+        "verb/absagen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/unverz%C3%BCglich": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "adjektiv/umgehend",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "adjektiv/umgehend": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "adjektiv/unverz%C3%BCglich",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/jemandem%20etwas%20leihen": {
+      "family": [
+        "verb/etwas%20verleihen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/etwas%20verleihen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/etwas%20verleihen": {
+      "family": [
+        "verb/jemandem%20etwas%20leihen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/jemandem%20etwas%20leihen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/zur%20Sprache%20bringen": {
+      "family": [
+        "verb/absprechen",
+        "wortgruppe/hoch%20und%20heilig%20versprechen",
+        "weitere/entsprechend",
+        "wortgruppe/zur%20Sprache%20kommen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/zur%20Sprache%20kommen": {
+      "family": [
+        "verb/absprechen",
+        "wortgruppe/hoch%20und%20heilig%20versprechen",
+        "weitere/entsprechend",
+        "wortgruppe/zur%20Sprache%20bringen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/haste%20nicht%20gesehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/es%20zieht%20sich%20zu": {
+      "family": [
+        "verb/f%C3%BCr%20jemanden%20oder%20etwas%20gelten",
+        "wortgruppe/jemanden%20aufziehen",
+        "verb/%C3%BCberziehen",
+        "verb/unterziehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/passen": {
+      "family": [
+        "verb/abpassen",
+        "verb/anpassen",
+        "verb/verpassen",
+        "verb/zu%20jemandem%20oder%20etwas%20passen",
+        "wortgruppe/passen%20wie%20angegossen",
+        "verb/aufpassen",
+        "verb/hinpassen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/zu%20jemandem%20oder%20etwas%20passen": {
+      "family": [
+        "verb/abpassen",
+        "verb/anpassen",
+        "verb/passen",
+        "verb/verpassen",
+        "wortgruppe/passen%20wie%20angegossen",
+        "verb/aufpassen",
+        "verb/hinpassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/sich%20in%20die%20Wolle%20kriegen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/sich%20in%20die%20Haare%20kriegen",
+            "sense": 0
+          },
+          {
+            "id": "verb/anlegen",
+            "sense": 3
+          }
+        ]
+      ]
+    },
+    "wortgruppe/sich%20in%20die%20Haare%20kriegen": {
+      "family": [
+        "wortgruppe/sich%20in%20den%20Haaren%20liegen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/sich%20in%20die%20Wolle%20kriegen",
+            "sense": 0
+          },
+          {
+            "id": "verb/anlegen",
+            "sense": 3
+          }
+        ]
+      ]
+    },
+    "wortgruppe/sich%20in%20den%20Haaren%20liegen": {
+      "family": [
+        "wortgruppe/sich%20in%20die%20Haare%20kriegen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/%C3%BCberfragt%20sein": {
+      "family": [
+        "verb/abfragen",
+        "verb/ausfragen",
+        "verb/sich%20durchfragen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/fordern": {
+      "family": [
+        "verb/anfordern"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/anfordern": {
+      "family": [
+        "verb/fordern"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/abarbeiten": {
+      "family": [
+        "nomen/Arbeitnehmer",
+        "nomen/Mitarbeiter",
+        "verb/ausarbeiten",
+        "verb/zuarbeiten",
+        "wortgruppe/auf%20der%20Arbeit",
+        "wortgruppe/bei%20der%20Arbeit",
+        "wortgruppe/zur%20Arbeit",
+        "verb/durcharbeiten",
+        "verb/%C3%BCberarbeiten",
+        "verb/sich%20%C3%BCberarbeiten",
+        "verb/einarbeiten",
+        "verb/nacharbeiten",
+        "verb/herausarbeiten",
+        "verb/sich%20etwas%20erarbeiten",
+        "verb/schwarzarbeiten",
+        "verb/erarbeiten"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/zuarbeiten": {
+      "family": [
+        "nomen/Arbeitnehmer",
+        "nomen/Mitarbeiter",
+        "verb/abarbeiten",
+        "verb/ausarbeiten",
+        "wortgruppe/auf%20der%20Arbeit",
+        "wortgruppe/bei%20der%20Arbeit",
+        "wortgruppe/zur%20Arbeit",
+        "verb/durcharbeiten",
+        "verb/%C3%BCberarbeiten",
+        "verb/sich%20%C3%BCberarbeiten",
+        "verb/einarbeiten",
+        "verb/nacharbeiten",
+        "verb/herausarbeiten",
+        "verb/sich%20etwas%20erarbeiten",
+        "verb/schwarzarbeiten",
+        "verb/erarbeiten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/ausarbeiten": {
+      "family": [
+        "nomen/Arbeitnehmer",
+        "nomen/Mitarbeiter",
+        "verb/abarbeiten",
+        "verb/zuarbeiten",
+        "wortgruppe/auf%20der%20Arbeit",
+        "wortgruppe/bei%20der%20Arbeit",
+        "wortgruppe/zur%20Arbeit",
+        "verb/durcharbeiten",
+        "verb/%C3%BCberarbeiten",
+        "verb/sich%20%C3%BCberarbeiten",
+        "verb/einarbeiten",
+        "verb/nacharbeiten",
+        "verb/herausarbeiten",
+        "verb/sich%20etwas%20erarbeiten",
+        "verb/schwarzarbeiten",
+        "verb/erarbeiten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/entfallen": {
+      "family": [
+        "wortgruppe/einen%20Unfall%20bauen",
+        "wortgruppe/Das%20ist%20nicht%20mein%20Fall"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/nicht%20drauf%20kommen": {
+      "family": [
+        "verb/entgegenkommen",
+        "verb/umkommen",
+        "verb/zurechtkommen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/hochheben": {
+      "family": [
+        "verb/abheben",
+        "verb/beheben",
+        "verb/entheben",
+        "verb/sich%20verheben",
+        "verb/hervorheben",
+        "verb/erheben",
+        "verb/sich%20erheben",
+        "verb/aufheben",
+        "verb/anheben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/beheben": {
+      "family": [
+        "verb/abheben",
+        "verb/hochheben",
+        "verb/entheben",
+        "verb/sich%20verheben",
+        "verb/hervorheben",
+        "verb/erheben",
+        "verb/sich%20erheben",
+        "verb/aufheben",
+        "verb/anheben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/abheben": {
+      "family": [
+        "verb/beheben",
+        "verb/hochheben",
+        "verb/entheben",
+        "verb/sich%20verheben",
+        "verb/hervorheben",
+        "verb/erheben",
+        "verb/sich%20erheben",
+        "verb/aufheben",
+        "verb/anheben"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/jemandem%20danken": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/sich%20bei%20jemandem%20bedanken",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/sich%20bei%20jemandem%20bedanken": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/jemandem%20danken",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/anlegen": {
+      "family": [
+        "adjektiv/%C3%BCberlegen%20sein",
+        "verb/beilegen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/erstellen",
+            "sense": 0
+          }
+        ],
+        [
+          {
+            "id": "verb/anziehen",
+            "sense": 0
+          }
+        ],
+        [],
+        [
+          {
+            "id": "wortgruppe/sich%20in%20die%20Haare%20kriegen",
+            "sense": 0
+          },
+          {
+            "id": "wortgruppe/sich%20in%20die%20Wolle%20kriegen",
+            "sense": 0
+          }
+        ],
+        [],
+        [
+          {
+            "id": "verb/investieren",
+            "sense": 0
+          }
+        ],
+        [],
+        [
+          {
+            "id": "verb/zielen",
+            "sense": 0
+          }
+        ],
+        [],
+        []
+      ]
+    },
+    "verb/anziehen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/anlegen",
+            "sense": 1
+          }
+        ]
+      ]
+    },
+    "verb/investieren": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/anlegen",
+            "sense": 5
+          }
+        ]
+      ]
+    },
+    "verb/zielen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/anlegen",
+            "sense": 7
+          }
+        ]
+      ]
+    },
+    "adjektiv/belesen": {
+      "family": [
+        "verb/ablesen",
+        "verb/gegenlesen",
+        "verb/lesen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/mitf%C3%BChren": {
+      "family": [
+        "verb/ausf%C3%BChren"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/ausf%C3%BChren": {
+      "family": [
+        "verb/mitf%C3%BChren"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "wortgruppe/zur%20Arbeit": {
+      "family": [
+        "nomen/Arbeitnehmer",
+        "nomen/Mitarbeiter",
+        "verb/abarbeiten",
+        "verb/ausarbeiten",
+        "verb/zuarbeiten",
+        "wortgruppe/auf%20der%20Arbeit",
+        "wortgruppe/bei%20der%20Arbeit"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/auf%20der%20Arbeit": {
+      "family": [
+        "nomen/Arbeitnehmer",
+        "nomen/Mitarbeiter",
+        "verb/abarbeiten",
+        "verb/ausarbeiten",
+        "verb/zuarbeiten",
+        "wortgruppe/bei%20der%20Arbeit",
+        "wortgruppe/zur%20Arbeit"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/bei%20der%20Arbeit": {
+      "family": [
+        "nomen/Arbeitnehmer",
+        "nomen/Mitarbeiter",
+        "verb/abarbeiten",
+        "verb/ausarbeiten",
+        "verb/zuarbeiten",
+        "wortgruppe/auf%20der%20Arbeit",
+        "wortgruppe/zur%20Arbeit"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/trauen": {
+      "family": [
+        "verb/sich%20etwas%20trauen",
+        "verb/auf%20jemanden%20oder%20etwas%20vertrauen",
+        "verb/anvertrauen",
+        "verb/sich%20anvertrauen",
+        "verb/zutrauen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20etwas%20trauen": {
+      "family": [
+        "verb/trauen",
+        "verb/auf%20jemanden%20oder%20etwas%20vertrauen",
+        "verb/anvertrauen",
+        "verb/sich%20anvertrauen",
+        "verb/zutrauen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20l%C3%B6sen": {
+      "family": [
+        "verb/l%C3%B6sen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/l%C3%B6sen": {
+      "family": [
+        "verb/sich%20l%C3%B6sen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/absetzen": {
+      "family": [
+        "verb/%C3%BCbersetzen",
+        "verb/ansetzen",
+        "verb/aussetzen",
+        "verb/sich%20durchsetzen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/kaltlassen": {
+      "family": [
+        "verb/nachlassen",
+        "wortgruppe/sich%20lassen%20%2B%20Infinitiv",
+        "wortgruppe/etwas%20machen%20lassen",
+        "wortgruppe/jemanden%20etwas%20tun%20lassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/nachlassen": {
+      "family": [
+        "verb/kaltlassen",
+        "wortgruppe/sich%20lassen%20%2B%20Infinitiv",
+        "wortgruppe/etwas%20machen%20lassen",
+        "wortgruppe/jemanden%20etwas%20tun%20lassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/stehenlassen": {
+      "family": [
+        "verb/gestehen",
+        "wortgruppe/auf%20etwas%20bestehen",
+        "wortgruppe/bestehen%20aus",
+        "wortgruppe/jemandem%20nicht%20in%20den%20Kopf%20gehen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/sich%20auszahlen": {
+      "family": [
+        "verb/abbezahlen",
+        "verb/abzahlen",
+        "verb/bezahlen",
+        "verb/zahlen",
+        "verb/anzahlen",
+        "verb/auszahlen",
+        "verb/zuzahlen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/sich%20bezahlt%20machen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/sich%20bezahlt%20machen": {
+      "family": [
+        "verb/blaumachen",
+        "verb/ausmachen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/sich%20auszahlen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/wirken": {
+      "family": [
+        "verb/sich%20auswirken",
+        "verb/einwirken",
+        "verb/entgegenwirken",
+        "verb/erwirken",
+        "verb/mitwirken",
+        "verb/nachwirken",
+        "verb/bewirken",
+        "verb/verwirken"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/sich%20auswirken": {
+      "family": [
+        "verb/wirken",
+        "verb/einwirken",
+        "verb/entgegenwirken",
+        "verb/erwirken",
+        "verb/mitwirken",
+        "verb/nachwirken",
+        "verb/bewirken",
+        "verb/verwirken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "weitere/gerade": {
+      "family": [],
+      "synonyms": [
+        [],
+        [
+          {
+            "id": "weitere/eben",
+            "sense": 1
+          },
+          {
+            "id": "wortgruppe/gerade%20eben",
+            "sense": 0
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/raten": {
+      "family": [
+        "verb/abraten",
+        "verb/anraten",
+        "verb/beraten",
+        "verb/erraten"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/anraten",
+            "sense": 0
+          }
+        ],
+        []
+      ]
+    },
+    "verb/abraten": {
+      "family": [
+        "verb/raten",
+        "verb/anraten",
+        "verb/beraten",
+        "verb/erraten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/beraten": {
+      "family": [
+        "verb/raten",
+        "verb/abraten",
+        "verb/anraten",
+        "verb/erraten"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/anraten": {
+      "family": [
+        "verb/raten",
+        "verb/abraten",
+        "verb/beraten",
+        "verb/erraten"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/raten",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/erraten": {
+      "family": [
+        "verb/raten",
+        "verb/abraten",
+        "verb/anraten",
+        "verb/beraten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/jemanden%20aufziehen": {
+      "family": [
+        "verb/f%C3%BCr%20jemanden%20oder%20etwas%20gelten",
+        "wortgruppe/es%20zieht%20sich%20zu",
+        "verb/%C3%BCberziehen",
+        "verb/unterziehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/zahlen": {
+      "family": [
+        "verb/abbezahlen",
+        "verb/abzahlen",
+        "verb/bezahlen",
+        "verb/sich%20auszahlen",
+        "verb/anzahlen",
+        "verb/auszahlen",
+        "verb/zuzahlen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/bezahlen": {
+      "family": [
+        "verb/abbezahlen",
+        "verb/abzahlen",
+        "verb/sich%20auszahlen",
+        "verb/zahlen",
+        "verb/anzahlen",
+        "verb/auszahlen",
+        "verb/zuzahlen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/abzahlen": {
+      "family": [
+        "verb/abbezahlen",
+        "verb/bezahlen",
+        "verb/sich%20auszahlen",
+        "verb/zahlen",
+        "verb/anzahlen",
+        "verb/auszahlen",
+        "verb/zuzahlen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/abbezahlen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/abbezahlen": {
+      "family": [
+        "verb/abzahlen",
+        "verb/bezahlen",
+        "verb/sich%20auszahlen",
+        "verb/zahlen",
+        "verb/anzahlen",
+        "verb/auszahlen",
+        "verb/zuzahlen"
+      ],
+      "synonyms": [
+        [
+          {
+            "id": "verb/abzahlen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/etwas%20mitgehen%20lassen": {
+      "family": [
+        "verb/%C3%BCbergehen",
+        "verb/angehen",
+        "verb/auf%20etwas%20eingehen",
+        "verb/eingehen",
+        "verb/glattgehen",
+        "verb/in%20sich%20gehen",
+        "verb/klargehen",
+        "verb/nahegehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/lesen": {
+      "family": [
+        "adjektiv/belesen",
+        "verb/ablesen",
+        "verb/gegenlesen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/verh%C3%B6ren": {
+      "family": [
+        "verb/abh%C3%B6ren",
+        "verb/heraush%C3%B6ren",
+        "verb/sich%20etwas%20anh%C3%B6ren",
+        "verb/jemandem%20etwas%20anh%C3%B6ren",
+        "verb/%C3%BCberh%C3%B6ren",
+        "verb/hinh%C3%B6ren",
+        "verb/wegh%C3%B6ren",
+        "verb/zuh%C3%B6ren",
+        "verb/sich%20umh%C3%B6ren"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "adjektiv/w%C3%BCtend%20%C3%BCber%20etwas%20sein": {
+      "family": [
+        "adjektiv/w%C3%BCtend%20auf%20jemanden%20sein"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/w%C3%BCtend%20auf%20jemanden%20sein": {
+      "family": [
+        "adjektiv/w%C3%BCtend%20%C3%BCber%20etwas%20sein"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20auf%20etwas%20freuen": {
+      "family": [
+        "verb/sich%20%C3%BCber%20etwas%20freuen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20%C3%BCber%20etwas%20freuen": {
+      "family": [
+        "verb/sich%20auf%20etwas%20freuen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/auftragen": {
+      "family": [
+        "wortgruppe/etwas%20machen%20lassen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/teilen": {
+      "family": [
+        "adjektiv/mitteilsam",
+        "verb/aufteilen",
+        "wortgruppe/jemanden%20etwas%20tun%20lassen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/aufteilen": {
+      "family": [
+        "adjektiv/mitteilsam",
+        "verb/teilen",
+        "wortgruppe/jemanden%20etwas%20tun%20lassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/betreten": {
+      "family": [
+        "verb/eintreten",
+        "wortgruppe/in%20Kraft%20treten",
+        "verb/jemanden%20vertreten",
+        "verb/k%C3%BCrzertreten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/eintreten": {
+      "family": [
+        "verb/betreten",
+        "wortgruppe/in%20Kraft%20treten",
+        "verb/jemanden%20vertreten",
+        "verb/k%C3%BCrzertreten"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/glattgehen": {
+      "family": [
+        "verb/%C3%BCbergehen",
+        "verb/angehen",
+        "verb/auf%20etwas%20eingehen",
+        "verb/eingehen",
+        "verb/in%20sich%20gehen",
+        "verb/klargehen",
+        "verb/nahegehen",
+        "wortgruppe/etwas%20mitgehen%20lassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/nahegehen": {
+      "family": [
+        "verb/%C3%BCbergehen",
+        "verb/angehen",
+        "verb/auf%20etwas%20eingehen",
+        "verb/eingehen",
+        "verb/glattgehen",
+        "verb/in%20sich%20gehen",
+        "verb/klargehen",
+        "wortgruppe/etwas%20mitgehen%20lassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "weitere/woher": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/wo%20%E2%80%A6%20her",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/wo%20%E2%80%A6%20her": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/woher",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "weitere/wohin": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/wo%20%E2%80%A6%20hin",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/wo%20%E2%80%A6%20hin": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/wohin",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/aufpassen": {
+      "family": [
+        "verb/abpassen",
+        "verb/anpassen",
+        "verb/passen",
+        "verb/verpassen",
+        "verb/zu%20jemandem%20oder%20etwas%20passen",
+        "wortgruppe/passen%20wie%20angegossen",
+        "verb/hinpassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/hinpassen": {
+      "family": [
+        "verb/abpassen",
+        "verb/anpassen",
+        "verb/passen",
+        "verb/verpassen",
+        "verb/zu%20jemandem%20oder%20etwas%20passen",
+        "wortgruppe/passen%20wie%20angegossen",
+        "verb/aufpassen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/einschlie%C3%9Fen": {
+      "family": [
+        "verb/abschlie%C3%9Fen",
+        "verb/anschlie%C3%9Fen",
+        "verb/beschlie%C3%9Fen",
+        "verb/verschlie%C3%9Fen",
+        "verb/sich%20einer%20Sache%20verschlie%C3%9Fen",
+        "verb/sich%20entschlie%C3%9Fen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/verschlie%C3%9Fen": {
+      "family": [
+        "verb/abschlie%C3%9Fen",
+        "verb/anschlie%C3%9Fen",
+        "verb/beschlie%C3%9Fen",
+        "verb/einschlie%C3%9Fen",
+        "verb/sich%20einer%20Sache%20verschlie%C3%9Fen",
+        "verb/sich%20entschlie%C3%9Fen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20einer%20Sache%20verschlie%C3%9Fen": {
+      "family": [
+        "verb/abschlie%C3%9Fen",
+        "verb/anschlie%C3%9Fen",
+        "verb/beschlie%C3%9Fen",
+        "verb/einschlie%C3%9Fen",
+        "verb/verschlie%C3%9Fen",
+        "verb/sich%20entschlie%C3%9Fen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/gegenzeichnen": {
+      "family": [
+        "verb/unterzeichnen",
+        "verb/auszeichnen",
+        "verb/abzeichnen",
+        "verb/sich%20durch%20etwas%20auszeichnen",
+        "verb/aufzeichnen",
+        "verb/einzeichnen",
+        "verb/bezeichnen",
+        "verb/verzeichnen",
+        "verb/sich%20verzeichnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/aufzeichnen": {
+      "family": [
+        "verb/unterzeichnen",
+        "verb/auszeichnen",
+        "verb/abzeichnen",
+        "verb/sich%20durch%20etwas%20auszeichnen",
+        "verb/gegenzeichnen",
+        "verb/einzeichnen",
+        "verb/bezeichnen",
+        "verb/verzeichnen",
+        "verb/sich%20verzeichnen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/einzeichnen": {
+      "family": [
+        "verb/unterzeichnen",
+        "verb/auszeichnen",
+        "verb/abzeichnen",
+        "verb/sich%20durch%20etwas%20auszeichnen",
+        "verb/gegenzeichnen",
+        "verb/aufzeichnen",
+        "verb/bezeichnen",
+        "verb/verzeichnen",
+        "verb/sich%20verzeichnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/bezeichnen": {
+      "family": [
+        "verb/unterzeichnen",
+        "verb/auszeichnen",
+        "verb/abzeichnen",
+        "verb/sich%20durch%20etwas%20auszeichnen",
+        "verb/gegenzeichnen",
+        "verb/aufzeichnen",
+        "verb/einzeichnen",
+        "verb/verzeichnen",
+        "verb/sich%20verzeichnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/verzeichnen": {
+      "family": [
+        "verb/unterzeichnen",
+        "verb/auszeichnen",
+        "verb/abzeichnen",
+        "verb/sich%20durch%20etwas%20auszeichnen",
+        "verb/gegenzeichnen",
+        "verb/aufzeichnen",
+        "verb/einzeichnen",
+        "verb/bezeichnen",
+        "verb/sich%20verzeichnen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/sich%20verzeichnen": {
+      "family": [
+        "verb/unterzeichnen",
+        "verb/auszeichnen",
+        "verb/abzeichnen",
+        "verb/sich%20durch%20etwas%20auszeichnen",
+        "verb/gegenzeichnen",
+        "verb/aufzeichnen",
+        "verb/einzeichnen",
+        "verb/bezeichnen",
+        "verb/verzeichnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/entgegensehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/ausreden": {
+      "family": [
+        "verb/einreden",
+        "verb/mitreden",
+        "verb/auf%20jemanden%20einreden",
+        "verb/sich%20etwas%20einreden",
+        "verb/sich%20herausreden",
+        "verb/kleinreden",
+        "verb/schlechtreden",
+        "wortgruppe/nicht%20mitreden%20k%C3%B6nnen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/sich%20herausreden": {
+      "family": [
+        "verb/einreden",
+        "verb/mitreden",
+        "verb/auf%20jemanden%20einreden",
+        "verb/sich%20etwas%20einreden",
+        "verb/ausreden",
+        "verb/kleinreden",
+        "verb/schlechtreden",
+        "wortgruppe/nicht%20mitreden%20k%C3%B6nnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/kleinreden": {
+      "family": [
+        "verb/einreden",
+        "verb/mitreden",
+        "verb/auf%20jemanden%20einreden",
+        "verb/sich%20etwas%20einreden",
+        "verb/ausreden",
+        "verb/sich%20herausreden",
+        "verb/schlechtreden",
+        "wortgruppe/nicht%20mitreden%20k%C3%B6nnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/schlechtreden": {
+      "family": [
+        "verb/einreden",
+        "verb/mitreden",
+        "verb/auf%20jemanden%20einreden",
+        "verb/sich%20etwas%20einreden",
+        "verb/ausreden",
+        "verb/sich%20herausreden",
+        "verb/kleinreden",
+        "wortgruppe/nicht%20mitreden%20k%C3%B6nnen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/jemandem%20etwas%20ansehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/als%20etwas%20ansehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/zusehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/%C3%BCbersehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20ansehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20umsehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20vorsehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20abstimmen": {
+      "family": [
+        "verb/stimmen",
+        "verb/abstimmen",
+        "verb/%C3%BCberstimmen",
+        "verb/%C3%BCbereinstimmen",
+        "verb/bestimmen",
+        "wortgruppe/bestimmt%20sein",
+        "verb/zustimmen",
+        "verb/umstimmen",
+        "verb/anstimmen",
+        "verb/einstimmen",
+        "verb/sich%20einstimmen",
+        "verb/verstimmen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/gedenken": {
+      "family": [
+        "verb/ausdenken",
+        "verb/nachdenken",
+        "verb/wegdenken",
+        "verb/bedenken",
+        "verb/umdenken",
+        "verb/andenken",
+        "verb/durchdenken",
+        "verb/%C3%BCberdenken"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/bedenken": {
+      "family": [
+        "verb/ausdenken",
+        "verb/nachdenken",
+        "verb/wegdenken",
+        "verb/gedenken",
+        "verb/umdenken",
+        "verb/andenken",
+        "verb/durchdenken",
+        "verb/%C3%BCberdenken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/umdenken": {
+      "family": [
+        "verb/ausdenken",
+        "verb/nachdenken",
+        "verb/wegdenken",
+        "verb/gedenken",
+        "verb/bedenken",
+        "verb/andenken",
+        "verb/durchdenken",
+        "verb/%C3%BCberdenken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/andenken": {
+      "family": [
+        "verb/ausdenken",
+        "verb/nachdenken",
+        "verb/wegdenken",
+        "verb/gedenken",
+        "verb/bedenken",
+        "verb/umdenken",
+        "verb/durchdenken",
+        "verb/%C3%BCberdenken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/durchdenken": {
+      "family": [
+        "verb/ausdenken",
+        "verb/nachdenken",
+        "verb/wegdenken",
+        "verb/gedenken",
+        "verb/bedenken",
+        "verb/umdenken",
+        "verb/andenken",
+        "verb/%C3%BCberdenken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/%C3%BCberdenken": {
+      "family": [
+        "verb/ausdenken",
+        "verb/nachdenken",
+        "verb/wegdenken",
+        "verb/gedenken",
+        "verb/bedenken",
+        "verb/umdenken",
+        "verb/andenken",
+        "verb/durchdenken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/jemanden%20aufgreifen": {
+      "family": [
+        "verb/begreifen",
+        "verb/greifen",
+        "wortgruppe/etwas%20aufgreifen",
+        "verb/durchgreifen",
+        "verb/angreifen",
+        "verb/eingreifen",
+        "verb/ergreifen",
+        "verb/zugreifen",
+        "verb/%C3%BCbergreifen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/durchgreifen": {
+      "family": [
+        "verb/begreifen",
+        "verb/greifen",
+        "wortgruppe/etwas%20aufgreifen",
+        "verb/jemanden%20aufgreifen",
+        "verb/angreifen",
+        "verb/eingreifen",
+        "verb/ergreifen",
+        "verb/zugreifen",
+        "verb/%C3%BCbergreifen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/angreifen": {
+      "family": [
+        "verb/begreifen",
+        "verb/greifen",
+        "wortgruppe/etwas%20aufgreifen",
+        "verb/jemanden%20aufgreifen",
+        "verb/durchgreifen",
+        "verb/eingreifen",
+        "verb/ergreifen",
+        "verb/zugreifen",
+        "verb/%C3%BCbergreifen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/eingreifen": {
+      "family": [
+        "verb/begreifen",
+        "verb/greifen",
+        "wortgruppe/etwas%20aufgreifen",
+        "verb/jemanden%20aufgreifen",
+        "verb/durchgreifen",
+        "verb/angreifen",
+        "verb/ergreifen",
+        "verb/zugreifen",
+        "verb/%C3%BCbergreifen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/ergreifen": {
+      "family": [
+        "verb/begreifen",
+        "verb/greifen",
+        "wortgruppe/etwas%20aufgreifen",
+        "verb/jemanden%20aufgreifen",
+        "verb/durchgreifen",
+        "verb/angreifen",
+        "verb/eingreifen",
+        "verb/zugreifen",
+        "verb/%C3%BCbergreifen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/zugreifen": {
+      "family": [
+        "verb/begreifen",
+        "verb/greifen",
+        "wortgruppe/etwas%20aufgreifen",
+        "verb/jemanden%20aufgreifen",
+        "verb/durchgreifen",
+        "verb/angreifen",
+        "verb/eingreifen",
+        "verb/ergreifen",
+        "verb/%C3%BCbergreifen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/%C3%BCbergreifen": {
+      "family": [
+        "verb/begreifen",
+        "verb/greifen",
+        "wortgruppe/etwas%20aufgreifen",
+        "verb/jemanden%20aufgreifen",
+        "verb/durchgreifen",
+        "verb/angreifen",
+        "verb/eingreifen",
+        "verb/ergreifen",
+        "verb/zugreifen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20zerstreiten": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/sich%20%C3%BCberwerfen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/die%20Augen%20verdrehen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/mit%20den%20Augen%20rollen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/mit%20den%20Augen%20rollen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/die%20Augen%20verdrehen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/eine%20Grimasse%20ziehen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/eine%20Grimasse%20schneiden",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/eine%20Grimasse%20schneiden": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/eine%20Grimasse%20ziehen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/ausleben": {
+      "family": [
+        "verb/vorleben",
+        "verb/beleben",
+        "verb/erleben",
+        "verb/durchleben",
+        "verb/sich%20einleben",
+        "verb/%C3%BCberleben",
+        "verb/sich%20%C3%BCberleben",
+        "verb/zusammenleben",
+        "verb/sich%20auseinanderleben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/durchleben": {
+      "family": [
+        "verb/vorleben",
+        "verb/beleben",
+        "verb/erleben",
+        "verb/ausleben",
+        "verb/sich%20einleben",
+        "verb/%C3%BCberleben",
+        "verb/sich%20%C3%BCberleben",
+        "verb/zusammenleben",
+        "verb/sich%20auseinanderleben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20einleben": {
+      "family": [
+        "verb/vorleben",
+        "verb/beleben",
+        "verb/erleben",
+        "verb/ausleben",
+        "verb/durchleben",
+        "verb/%C3%BCberleben",
+        "verb/sich%20%C3%BCberleben",
+        "verb/zusammenleben",
+        "verb/sich%20auseinanderleben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/%C3%BCberleben": {
+      "family": [
+        "verb/vorleben",
+        "verb/beleben",
+        "verb/erleben",
+        "verb/ausleben",
+        "verb/durchleben",
+        "verb/sich%20einleben",
+        "verb/sich%20%C3%BCberleben",
+        "verb/zusammenleben",
+        "verb/sich%20auseinanderleben"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/sich%20%C3%BCberleben": {
+      "family": [
+        "verb/vorleben",
+        "verb/beleben",
+        "verb/erleben",
+        "verb/ausleben",
+        "verb/durchleben",
+        "verb/sich%20einleben",
+        "verb/%C3%BCberleben",
+        "verb/zusammenleben",
+        "verb/sich%20auseinanderleben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/zusammenleben": {
+      "family": [
+        "verb/vorleben",
+        "verb/beleben",
+        "verb/erleben",
+        "verb/ausleben",
+        "verb/durchleben",
+        "verb/sich%20einleben",
+        "verb/%C3%BCberleben",
+        "verb/sich%20%C3%BCberleben",
+        "verb/sich%20auseinanderleben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20auseinanderleben": {
+      "family": [
+        "verb/vorleben",
+        "verb/beleben",
+        "verb/erleben",
+        "verb/ausleben",
+        "verb/durchleben",
+        "verb/sich%20einleben",
+        "verb/%C3%BCberleben",
+        "verb/sich%20%C3%BCberleben",
+        "verb/zusammenleben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20totlachen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/sich%20kranklachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20schieflachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20kaputtlachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20schlapplachen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/sich%20kranklachen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/sich%20totlachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20schieflachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20kaputtlachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20schlapplachen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/sich%20schieflachen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/sich%20totlachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20kranklachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20kaputtlachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20schlapplachen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/sich%20kaputtlachen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/sich%20totlachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20kranklachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20schieflachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20schlapplachen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/sich%20schlapplachen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/sich%20totlachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20kranklachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20schieflachen",
+            "sense": 0
+          },
+          {
+            "id": "verb/sich%20kaputtlachen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/sich%20einm%C3%BCmmeln": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/sich%20einmummeln",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/sich%20einmummeln": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/sich%20einm%C3%BCmmeln",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/schlafen%20wie%20ein%20Murmeltier": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/schlafen%20wie%20ein%20Stein",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/schlafen%20wie%20ein%20Stein": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/schlafen%20wie%20ein%20Murmeltier",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/aussehen%20wie%20geleckt": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "nomen/Versehen",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/anerkennen": {
+      "family": [
+        "verb/sich%20auskennen",
+        "verb/sich%20zu%20etwas%20bekennen",
+        "verb/wiedererkennen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/wiedererkennen": {
+      "family": [
+        "verb/sich%20auskennen",
+        "verb/sich%20zu%20etwas%20bekennen",
+        "verb/anerkennen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/verscherbeln": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/verramschen",
+            "sense": 0
+          },
+          {
+            "id": "verb/verh%C3%B6kern",
+            "sense": 0
+          },
+          {
+            "id": "verb/verkloppen",
+            "sense": 0
+          },
+          {
+            "id": "verb/verscheuern",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/verramschen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/verscherbeln",
+            "sense": 0
+          },
+          {
+            "id": "verb/verh%C3%B6kern",
+            "sense": 0
+          },
+          {
+            "id": "verb/verkloppen",
+            "sense": 0
+          },
+          {
+            "id": "verb/verscheuern",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/verh%C3%B6kern": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/verscherbeln",
+            "sense": 0
+          },
+          {
+            "id": "verb/verramschen",
+            "sense": 0
+          },
+          {
+            "id": "verb/verkloppen",
+            "sense": 0
+          },
+          {
+            "id": "verb/verscheuern",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/verkloppen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/verscherbeln",
+            "sense": 0
+          },
+          {
+            "id": "verb/verramschen",
+            "sense": 0
+          },
+          {
+            "id": "verb/verh%C3%B6kern",
+            "sense": 0
+          },
+          {
+            "id": "verb/verscheuern",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/verscheuern": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/verscherbeln",
+            "sense": 0
+          },
+          {
+            "id": "verb/verramschen",
+            "sense": 0
+          },
+          {
+            "id": "verb/verh%C3%B6kern",
+            "sense": 0
+          },
+          {
+            "id": "verb/verkloppen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/krankschreiben": {
+      "family": [
+        "verb/abschreiben",
+        "verb/aufschreiben",
+        "verb/unterschreiben",
+        "verb/umschreiben",
+        "verb/%C3%BCberschreiben",
+        "verb/gutschreiben",
+        "verb/verschreiben",
+        "verb/sich%20verschreiben",
+        "verb/sich%20einer%20Sache%20verschreiben",
+        "verb/anschreiben",
+        "verb/zuschreiben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20entschlie%C3%9Fen": {
+      "family": [
+        "verb/abschlie%C3%9Fen",
+        "verb/anschlie%C3%9Fen",
+        "verb/beschlie%C3%9Fen",
+        "verb/einschlie%C3%9Fen",
+        "verb/verschlie%C3%9Fen",
+        "verb/sich%20einer%20Sache%20verschlie%C3%9Fen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "weitere/ruckzuck": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/ratzfatz",
+            "sense": 0
+          },
+          {
+            "id": "wortgruppe/in%20null%20Komma%20nichts",
+            "sense": 0
+          },
+          {
+            "id": "wortgruppe/im%20Handumdrehen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "weitere/ratzfatz": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/ruckzuck",
+            "sense": 0
+          },
+          {
+            "id": "wortgruppe/in%20null%20Komma%20nichts",
+            "sense": 0
+          },
+          {
+            "id": "wortgruppe/im%20Handumdrehen",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/zurichten": {
+      "family": [
+        "verb/abrichten",
+        "verb/anrichten",
+        "verb/errichten",
+        "verb/aufrichten",
+        "verb/einrichten",
+        "verb/es%20einrichten",
+        "verb/entrichten",
+        "verb/ausrichten",
+        "verb/berichten",
+        "verb/herrichten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/errichten": {
+      "family": [
+        "verb/abrichten",
+        "verb/anrichten",
+        "verb/zurichten",
+        "verb/aufrichten",
+        "verb/einrichten",
+        "verb/es%20einrichten",
+        "verb/entrichten",
+        "verb/ausrichten",
+        "verb/berichten",
+        "verb/herrichten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/aufrichten": {
+      "family": [
+        "verb/abrichten",
+        "verb/anrichten",
+        "verb/zurichten",
+        "verb/errichten",
+        "verb/einrichten",
+        "verb/es%20einrichten",
+        "verb/entrichten",
+        "verb/ausrichten",
+        "verb/berichten",
+        "verb/herrichten"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/einrichten": {
+      "family": [
+        "verb/abrichten",
+        "verb/anrichten",
+        "verb/zurichten",
+        "verb/errichten",
+        "verb/aufrichten",
+        "verb/es%20einrichten",
+        "verb/entrichten",
+        "verb/ausrichten",
+        "verb/berichten",
+        "verb/herrichten"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/es%20einrichten": {
+      "family": [
+        "verb/abrichten",
+        "verb/anrichten",
+        "verb/zurichten",
+        "verb/errichten",
+        "verb/aufrichten",
+        "verb/einrichten",
+        "verb/entrichten",
+        "verb/ausrichten",
+        "verb/berichten",
+        "verb/herrichten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/entrichten": {
+      "family": [
+        "verb/abrichten",
+        "verb/anrichten",
+        "verb/zurichten",
+        "verb/errichten",
+        "verb/aufrichten",
+        "verb/einrichten",
+        "verb/es%20einrichten",
+        "verb/ausrichten",
+        "verb/berichten",
+        "verb/herrichten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/ausrichten": {
+      "family": [
+        "verb/abrichten",
+        "verb/anrichten",
+        "verb/zurichten",
+        "verb/errichten",
+        "verb/aufrichten",
+        "verb/einrichten",
+        "verb/es%20einrichten",
+        "verb/entrichten",
+        "verb/berichten",
+        "verb/herrichten"
+      ],
+      "synonyms": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/berichten": {
+      "family": [
+        "verb/abrichten",
+        "verb/anrichten",
+        "verb/zurichten",
+        "verb/errichten",
+        "verb/aufrichten",
+        "verb/einrichten",
+        "verb/es%20einrichten",
+        "verb/entrichten",
+        "verb/ausrichten",
+        "verb/herrichten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/herrichten": {
+      "family": [
+        "verb/abrichten",
+        "verb/anrichten",
+        "verb/zurichten",
+        "verb/errichten",
+        "verb/aufrichten",
+        "verb/einrichten",
+        "verb/es%20einrichten",
+        "verb/entrichten",
+        "verb/ausrichten",
+        "verb/berichten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/auff%C3%A4llig": {
+      "family": [
+        "adjektiv/abf%C3%A4llig",
+        "adjektiv/beif%C3%A4llig",
+        "adjektiv/hinf%C3%A4llig",
+        "adjektiv/%C3%BCberf%C3%A4llig",
+        "adjektiv/zuf%C3%A4llig",
+        "adjektiv/anf%C3%A4llig",
+        "adjektiv/f%C3%A4llig"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/hinf%C3%A4llig": {
+      "family": [
+        "adjektiv/abf%C3%A4llig",
+        "adjektiv/beif%C3%A4llig",
+        "adjektiv/auff%C3%A4llig",
+        "adjektiv/%C3%BCberf%C3%A4llig",
+        "adjektiv/zuf%C3%A4llig",
+        "adjektiv/anf%C3%A4llig",
+        "adjektiv/f%C3%A4llig"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/%C3%BCberf%C3%A4llig": {
+      "family": [
+        "adjektiv/abf%C3%A4llig",
+        "adjektiv/beif%C3%A4llig",
+        "adjektiv/auff%C3%A4llig",
+        "adjektiv/hinf%C3%A4llig",
+        "adjektiv/zuf%C3%A4llig",
+        "adjektiv/anf%C3%A4llig",
+        "adjektiv/f%C3%A4llig"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "adjektiv/zuf%C3%A4llig": {
+      "family": [
+        "adjektiv/abf%C3%A4llig",
+        "adjektiv/beif%C3%A4llig",
+        "adjektiv/auff%C3%A4llig",
+        "adjektiv/hinf%C3%A4llig",
+        "adjektiv/%C3%BCberf%C3%A4llig",
+        "adjektiv/anf%C3%A4llig",
+        "adjektiv/f%C3%A4llig"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/anf%C3%A4llig": {
+      "family": [
+        "adjektiv/abf%C3%A4llig",
+        "adjektiv/beif%C3%A4llig",
+        "adjektiv/auff%C3%A4llig",
+        "adjektiv/hinf%C3%A4llig",
+        "adjektiv/%C3%BCberf%C3%A4llig",
+        "adjektiv/zuf%C3%A4llig",
+        "adjektiv/f%C3%A4llig"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "adjektiv/f%C3%A4llig": {
+      "family": [
+        "adjektiv/abf%C3%A4llig",
+        "adjektiv/beif%C3%A4llig",
+        "adjektiv/auff%C3%A4llig",
+        "adjektiv/hinf%C3%A4llig",
+        "adjektiv/%C3%BCberf%C3%A4llig",
+        "adjektiv/zuf%C3%A4llig",
+        "adjektiv/anf%C3%A4llig"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "nomen/Versehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "wortgruppe/aus%20Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/aus%20Versehen": {
+      "family": [
+        "verb/aussehen",
+        "verb/vorsehen",
+        "wortgruppe/alt%20aussehen",
+        "wortgruppe/haste%20nicht%20gesehen",
+        "wortgruppe/rot%20sehen",
+        "verb/jemandem%20etwas%20ansehen",
+        "verb/als%20etwas%20ansehen",
+        "verb/zusehen",
+        "verb/%C3%BCbersehen",
+        "verb/sich%20ansehen",
+        "verb/sich%20umsehen",
+        "verb/sich%20vorsehen",
+        "wortgruppe/aussehen%20wie%20geleckt",
+        "nomen/Versehen",
+        "verb/entgegensehen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/%C3%BCberschreiben": {
+      "family": [
+        "verb/abschreiben",
+        "verb/aufschreiben",
+        "verb/unterschreiben",
+        "verb/umschreiben",
+        "verb/krankschreiben",
+        "verb/gutschreiben",
+        "verb/verschreiben",
+        "verb/sich%20verschreiben",
+        "verb/sich%20einer%20Sache%20verschreiben",
+        "verb/anschreiben",
+        "verb/zuschreiben"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/gutschreiben": {
+      "family": [
+        "verb/abschreiben",
+        "verb/aufschreiben",
+        "verb/unterschreiben",
+        "verb/umschreiben",
+        "verb/krankschreiben",
+        "verb/%C3%BCberschreiben",
+        "verb/verschreiben",
+        "verb/sich%20verschreiben",
+        "verb/sich%20einer%20Sache%20verschreiben",
+        "verb/anschreiben",
+        "verb/zuschreiben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/verschreiben": {
+      "family": [
+        "verb/abschreiben",
+        "verb/aufschreiben",
+        "verb/unterschreiben",
+        "verb/umschreiben",
+        "verb/krankschreiben",
+        "verb/%C3%BCberschreiben",
+        "verb/gutschreiben",
+        "verb/sich%20verschreiben",
+        "verb/sich%20einer%20Sache%20verschreiben",
+        "verb/anschreiben",
+        "verb/zuschreiben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20verschreiben": {
+      "family": [
+        "verb/abschreiben",
+        "verb/aufschreiben",
+        "verb/unterschreiben",
+        "verb/umschreiben",
+        "verb/krankschreiben",
+        "verb/%C3%BCberschreiben",
+        "verb/gutschreiben",
+        "verb/verschreiben",
+        "verb/sich%20einer%20Sache%20verschreiben",
+        "verb/anschreiben",
+        "verb/zuschreiben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20einer%20Sache%20verschreiben": {
+      "family": [
+        "verb/abschreiben",
+        "verb/aufschreiben",
+        "verb/unterschreiben",
+        "verb/umschreiben",
+        "verb/krankschreiben",
+        "verb/%C3%BCberschreiben",
+        "verb/gutschreiben",
+        "verb/verschreiben",
+        "verb/sich%20verschreiben",
+        "verb/anschreiben",
+        "verb/zuschreiben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/anschreiben": {
+      "family": [
+        "verb/abschreiben",
+        "verb/aufschreiben",
+        "verb/unterschreiben",
+        "verb/umschreiben",
+        "verb/krankschreiben",
+        "verb/%C3%BCberschreiben",
+        "verb/gutschreiben",
+        "verb/verschreiben",
+        "verb/sich%20verschreiben",
+        "verb/sich%20einer%20Sache%20verschreiben",
+        "verb/zuschreiben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/zuschreiben": {
+      "family": [
+        "verb/abschreiben",
+        "verb/aufschreiben",
+        "verb/unterschreiben",
+        "verb/umschreiben",
+        "verb/krankschreiben",
+        "verb/%C3%BCberschreiben",
+        "verb/gutschreiben",
+        "verb/verschreiben",
+        "verb/sich%20verschreiben",
+        "verb/sich%20einer%20Sache%20verschreiben",
+        "verb/anschreiben"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "wortgruppe/nach%20und%20nach": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "weitere/allm%C3%A4hlich",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/mit%20Ach%20und%20Krach": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/mit%20M%C3%BChe%20und%20Not",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/abstimmen": {
+      "family": [
+        "verb/stimmen",
+        "verb/sich%20abstimmen",
+        "verb/%C3%BCberstimmen",
+        "verb/%C3%BCbereinstimmen",
+        "verb/bestimmen",
+        "wortgruppe/bestimmt%20sein",
+        "verb/zustimmen",
+        "verb/umstimmen",
+        "verb/anstimmen",
+        "verb/einstimmen",
+        "verb/sich%20einstimmen",
+        "verb/verstimmen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/%C3%BCberstimmen": {
+      "family": [
+        "verb/stimmen",
+        "verb/abstimmen",
+        "verb/sich%20abstimmen",
+        "verb/%C3%BCbereinstimmen",
+        "verb/bestimmen",
+        "wortgruppe/bestimmt%20sein",
+        "verb/zustimmen",
+        "verb/umstimmen",
+        "verb/anstimmen",
+        "verb/einstimmen",
+        "verb/sich%20einstimmen",
+        "verb/verstimmen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/%C3%BCbereinstimmen": {
+      "family": [
+        "verb/stimmen",
+        "verb/abstimmen",
+        "verb/sich%20abstimmen",
+        "verb/%C3%BCberstimmen",
+        "verb/bestimmen",
+        "wortgruppe/bestimmt%20sein",
+        "verb/zustimmen",
+        "verb/umstimmen",
+        "verb/anstimmen",
+        "verb/einstimmen",
+        "verb/sich%20einstimmen",
+        "verb/verstimmen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/bestimmen": {
+      "family": [
+        "verb/stimmen",
+        "verb/abstimmen",
+        "verb/sich%20abstimmen",
+        "verb/%C3%BCberstimmen",
+        "verb/%C3%BCbereinstimmen",
+        "wortgruppe/bestimmt%20sein",
+        "verb/zustimmen",
+        "verb/umstimmen",
+        "verb/anstimmen",
+        "verb/einstimmen",
+        "verb/sich%20einstimmen",
+        "verb/verstimmen"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "wortgruppe/bestimmt%20sein": {
+      "family": [
+        "verb/stimmen",
+        "verb/abstimmen",
+        "verb/sich%20abstimmen",
+        "verb/%C3%BCberstimmen",
+        "verb/%C3%BCbereinstimmen",
+        "verb/bestimmen",
+        "verb/zustimmen",
+        "verb/umstimmen",
+        "verb/anstimmen",
+        "verb/einstimmen",
+        "verb/sich%20einstimmen",
+        "verb/verstimmen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/zustimmen": {
+      "family": [
+        "verb/stimmen",
+        "verb/abstimmen",
+        "verb/sich%20abstimmen",
+        "verb/%C3%BCberstimmen",
+        "verb/%C3%BCbereinstimmen",
+        "verb/bestimmen",
+        "wortgruppe/bestimmt%20sein",
+        "verb/umstimmen",
+        "verb/anstimmen",
+        "verb/einstimmen",
+        "verb/sich%20einstimmen",
+        "verb/verstimmen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/umstimmen": {
+      "family": [
+        "verb/stimmen",
+        "verb/abstimmen",
+        "verb/sich%20abstimmen",
+        "verb/%C3%BCberstimmen",
+        "verb/%C3%BCbereinstimmen",
+        "verb/bestimmen",
+        "wortgruppe/bestimmt%20sein",
+        "verb/zustimmen",
+        "verb/anstimmen",
+        "verb/einstimmen",
+        "verb/sich%20einstimmen",
+        "verb/verstimmen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/anstimmen": {
+      "family": [
+        "verb/stimmen",
+        "verb/abstimmen",
+        "verb/sich%20abstimmen",
+        "verb/%C3%BCberstimmen",
+        "verb/%C3%BCbereinstimmen",
+        "verb/bestimmen",
+        "wortgruppe/bestimmt%20sein",
+        "verb/zustimmen",
+        "verb/umstimmen",
+        "verb/einstimmen",
+        "verb/sich%20einstimmen",
+        "verb/verstimmen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/einstimmen": {
+      "family": [
+        "verb/stimmen",
+        "verb/abstimmen",
+        "verb/sich%20abstimmen",
+        "verb/%C3%BCberstimmen",
+        "verb/%C3%BCbereinstimmen",
+        "verb/bestimmen",
+        "wortgruppe/bestimmt%20sein",
+        "verb/zustimmen",
+        "verb/umstimmen",
+        "verb/anstimmen",
+        "verb/sich%20einstimmen",
+        "verb/verstimmen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/sich%20einstimmen": {
+      "family": [
+        "verb/stimmen",
+        "verb/abstimmen",
+        "verb/sich%20abstimmen",
+        "verb/%C3%BCberstimmen",
+        "verb/%C3%BCbereinstimmen",
+        "verb/bestimmen",
+        "wortgruppe/bestimmt%20sein",
+        "verb/zustimmen",
+        "verb/umstimmen",
+        "verb/anstimmen",
+        "verb/einstimmen",
+        "verb/verstimmen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/verstimmen": {
+      "family": [
+        "verb/stimmen",
+        "verb/abstimmen",
+        "verb/sich%20abstimmen",
+        "verb/%C3%BCberstimmen",
+        "verb/%C3%BCbereinstimmen",
+        "verb/bestimmen",
+        "wortgruppe/bestimmt%20sein",
+        "verb/zustimmen",
+        "verb/umstimmen",
+        "verb/anstimmen",
+        "verb/einstimmen",
+        "verb/sich%20einstimmen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "wortgruppe/mit%20M%C3%BChe%20und%20Not": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "wortgruppe/mit%20Ach%20und%20Krach",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/sich%20%C3%BCberwerfen": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "verb/sich%20zerstreiten",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "wortgruppe/nicht%20mitreden%20k%C3%B6nnen": {
+      "family": [
+        "verb/einreden",
+        "verb/mitreden",
+        "verb/auf%20jemanden%20einreden",
+        "verb/sich%20etwas%20einreden",
+        "verb/ausreden",
+        "verb/sich%20herausreden",
+        "verb/kleinreden",
+        "verb/schlechtreden"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/durcharbeiten": {
+      "family": [
+        "verb/abarbeiten",
+        "verb/zuarbeiten",
+        "verb/ausarbeiten",
+        "verb/%C3%BCberarbeiten",
+        "verb/sich%20%C3%BCberarbeiten",
+        "verb/einarbeiten",
+        "verb/nacharbeiten",
+        "verb/herausarbeiten",
+        "verb/sich%20etwas%20erarbeiten",
+        "verb/schwarzarbeiten",
+        "verb/erarbeiten"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/%C3%BCberarbeiten": {
+      "family": [
+        "verb/abarbeiten",
+        "verb/zuarbeiten",
+        "verb/ausarbeiten",
+        "verb/durcharbeiten",
+        "verb/sich%20%C3%BCberarbeiten",
+        "verb/einarbeiten",
+        "verb/nacharbeiten",
+        "verb/herausarbeiten",
+        "verb/sich%20etwas%20erarbeiten",
+        "verb/schwarzarbeiten",
+        "verb/erarbeiten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20%C3%BCberarbeiten": {
+      "family": [
+        "verb/abarbeiten",
+        "verb/zuarbeiten",
+        "verb/ausarbeiten",
+        "verb/durcharbeiten",
+        "verb/%C3%BCberarbeiten",
+        "verb/einarbeiten",
+        "verb/nacharbeiten",
+        "verb/herausarbeiten",
+        "verb/sich%20etwas%20erarbeiten",
+        "verb/schwarzarbeiten",
+        "verb/erarbeiten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/einarbeiten": {
+      "family": [
+        "verb/abarbeiten",
+        "verb/zuarbeiten",
+        "verb/ausarbeiten",
+        "verb/durcharbeiten",
+        "verb/%C3%BCberarbeiten",
+        "verb/sich%20%C3%BCberarbeiten",
+        "verb/nacharbeiten",
+        "verb/herausarbeiten",
+        "verb/sich%20etwas%20erarbeiten",
+        "verb/schwarzarbeiten",
+        "verb/erarbeiten"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/nacharbeiten": {
+      "family": [
+        "verb/abarbeiten",
+        "verb/zuarbeiten",
+        "verb/ausarbeiten",
+        "verb/durcharbeiten",
+        "verb/%C3%BCberarbeiten",
+        "verb/sich%20%C3%BCberarbeiten",
+        "verb/einarbeiten",
+        "verb/herausarbeiten",
+        "verb/sich%20etwas%20erarbeiten",
+        "verb/schwarzarbeiten",
+        "verb/erarbeiten"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/herausarbeiten": {
+      "family": [
+        "verb/abarbeiten",
+        "verb/zuarbeiten",
+        "verb/ausarbeiten",
+        "verb/durcharbeiten",
+        "verb/%C3%BCberarbeiten",
+        "verb/sich%20%C3%BCberarbeiten",
+        "verb/einarbeiten",
+        "verb/nacharbeiten",
+        "verb/sich%20etwas%20erarbeiten",
+        "verb/schwarzarbeiten",
+        "verb/erarbeiten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20etwas%20erarbeiten": {
+      "family": [
+        "verb/abarbeiten",
+        "verb/zuarbeiten",
+        "verb/ausarbeiten",
+        "verb/durcharbeiten",
+        "verb/%C3%BCberarbeiten",
+        "verb/sich%20%C3%BCberarbeiten",
+        "verb/einarbeiten",
+        "verb/nacharbeiten",
+        "verb/herausarbeiten",
+        "verb/schwarzarbeiten",
+        "verb/erarbeiten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/schwarzarbeiten": {
+      "family": [
+        "verb/abarbeiten",
+        "verb/zuarbeiten",
+        "verb/ausarbeiten",
+        "verb/durcharbeiten",
+        "verb/%C3%BCberarbeiten",
+        "verb/sich%20%C3%BCberarbeiten",
+        "verb/einarbeiten",
+        "verb/nacharbeiten",
+        "verb/herausarbeiten",
+        "verb/sich%20etwas%20erarbeiten",
+        "verb/erarbeiten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/erarbeiten": {
+      "family": [
+        "verb/abarbeiten",
+        "verb/zuarbeiten",
+        "verb/ausarbeiten",
+        "verb/durcharbeiten",
+        "verb/%C3%BCberarbeiten",
+        "verb/sich%20%C3%BCberarbeiten",
+        "verb/einarbeiten",
+        "verb/nacharbeiten",
+        "verb/herausarbeiten",
+        "verb/sich%20etwas%20erarbeiten",
+        "verb/schwarzarbeiten"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/entheben": {
+      "family": [
+        "verb/abheben",
+        "verb/beheben",
+        "verb/hochheben",
+        "verb/sich%20verheben",
+        "verb/hervorheben",
+        "verb/erheben",
+        "verb/sich%20erheben",
+        "verb/aufheben",
+        "verb/anheben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20verheben": {
+      "family": [
+        "verb/abheben",
+        "verb/beheben",
+        "verb/hochheben",
+        "verb/entheben",
+        "verb/hervorheben",
+        "verb/erheben",
+        "verb/sich%20erheben",
+        "verb/aufheben",
+        "verb/anheben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/hervorheben": {
+      "family": [
+        "verb/abheben",
+        "verb/beheben",
+        "verb/hochheben",
+        "verb/entheben",
+        "verb/sich%20verheben",
+        "verb/erheben",
+        "verb/sich%20erheben",
+        "verb/aufheben",
+        "verb/anheben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/erheben": {
+      "family": [
+        "verb/abheben",
+        "verb/beheben",
+        "verb/hochheben",
+        "verb/entheben",
+        "verb/sich%20verheben",
+        "verb/hervorheben",
+        "verb/sich%20erheben",
+        "verb/aufheben",
+        "verb/anheben"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20erheben": {
+      "family": [
+        "verb/abheben",
+        "verb/beheben",
+        "verb/hochheben",
+        "verb/entheben",
+        "verb/sich%20verheben",
+        "verb/hervorheben",
+        "verb/erheben",
+        "verb/aufheben",
+        "verb/anheben"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/aufheben": {
+      "family": [
+        "verb/abheben",
+        "verb/beheben",
+        "verb/hochheben",
+        "verb/entheben",
+        "verb/sich%20verheben",
+        "verb/hervorheben",
+        "verb/erheben",
+        "verb/sich%20erheben",
+        "verb/anheben"
+      ],
+      "synonyms": [
+        [],
+        [],
+        []
+      ]
+    },
+    "verb/anheben": {
+      "family": [
+        "verb/abheben",
+        "verb/beheben",
+        "verb/hochheben",
+        "verb/entheben",
+        "verb/sich%20verheben",
+        "verb/hervorheben",
+        "verb/erheben",
+        "verb/sich%20erheben",
+        "verb/aufheben"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "adjektiv/schlau": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "adjektiv/clever",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "adjektiv/clever": {
+      "family": [],
+      "synonyms": [
+        [
+          {
+            "id": "adjektiv/schlau",
+            "sense": 0
+          }
+        ]
+      ]
+    },
+    "verb/auf%20jemanden%20oder%20etwas%20vertrauen": {
+      "family": [
+        "verb/trauen",
+        "verb/sich%20etwas%20trauen",
+        "verb/anvertrauen",
+        "verb/sich%20anvertrauen",
+        "verb/zutrauen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/anvertrauen": {
+      "family": [
+        "verb/trauen",
+        "verb/sich%20etwas%20trauen",
+        "verb/auf%20jemanden%20oder%20etwas%20vertrauen",
+        "verb/sich%20anvertrauen",
+        "verb/zutrauen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20anvertrauen": {
+      "family": [
+        "verb/trauen",
+        "verb/sich%20etwas%20trauen",
+        "verb/auf%20jemanden%20oder%20etwas%20vertrauen",
+        "verb/anvertrauen",
+        "verb/zutrauen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/zutrauen": {
+      "family": [
+        "verb/trauen",
+        "verb/sich%20etwas%20trauen",
+        "verb/auf%20jemanden%20oder%20etwas%20vertrauen",
+        "verb/anvertrauen",
+        "verb/sich%20anvertrauen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/einwirken": {
+      "family": [
+        "verb/wirken",
+        "verb/sich%20auswirken",
+        "verb/entgegenwirken",
+        "verb/erwirken",
+        "verb/mitwirken",
+        "verb/nachwirken",
+        "verb/bewirken",
+        "verb/verwirken"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/entgegenwirken": {
+      "family": [
+        "verb/wirken",
+        "verb/sich%20auswirken",
+        "verb/einwirken",
+        "verb/erwirken",
+        "verb/mitwirken",
+        "verb/nachwirken",
+        "verb/bewirken",
+        "verb/verwirken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/erwirken": {
+      "family": [
+        "verb/wirken",
+        "verb/sich%20auswirken",
+        "verb/einwirken",
+        "verb/entgegenwirken",
+        "verb/mitwirken",
+        "verb/nachwirken",
+        "verb/bewirken",
+        "verb/verwirken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/mitwirken": {
+      "family": [
+        "verb/wirken",
+        "verb/sich%20auswirken",
+        "verb/einwirken",
+        "verb/entgegenwirken",
+        "verb/erwirken",
+        "verb/nachwirken",
+        "verb/bewirken",
+        "verb/verwirken"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/nachwirken": {
+      "family": [
+        "verb/wirken",
+        "verb/sich%20auswirken",
+        "verb/einwirken",
+        "verb/entgegenwirken",
+        "verb/erwirken",
+        "verb/mitwirken",
+        "verb/bewirken",
+        "verb/verwirken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/bewirken": {
+      "family": [
+        "verb/wirken",
+        "verb/sich%20auswirken",
+        "verb/einwirken",
+        "verb/entgegenwirken",
+        "verb/erwirken",
+        "verb/mitwirken",
+        "verb/nachwirken",
+        "verb/verwirken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/verwirken": {
+      "family": [
+        "verb/wirken",
+        "verb/sich%20auswirken",
+        "verb/einwirken",
+        "verb/entgegenwirken",
+        "verb/erwirken",
+        "verb/mitwirken",
+        "verb/nachwirken",
+        "verb/bewirken"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/anzahlen": {
+      "family": [
+        "verb/abbezahlen",
+        "verb/abzahlen",
+        "verb/bezahlen",
+        "verb/sich%20auszahlen",
+        "verb/zahlen",
+        "verb/auszahlen",
+        "verb/zuzahlen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/auszahlen": {
+      "family": [
+        "verb/abbezahlen",
+        "verb/abzahlen",
+        "verb/bezahlen",
+        "verb/sich%20auszahlen",
+        "verb/zahlen",
+        "verb/anzahlen",
+        "verb/zuzahlen"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/zuzahlen": {
+      "family": [
+        "verb/abbezahlen",
+        "verb/abzahlen",
+        "verb/bezahlen",
+        "verb/sich%20auszahlen",
+        "verb/zahlen",
+        "verb/anzahlen",
+        "verb/auszahlen"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/heraush%C3%B6ren": {
+      "family": [
+        "verb/abh%C3%B6ren",
+        "verb/verh%C3%B6ren",
+        "verb/sich%20etwas%20anh%C3%B6ren",
+        "verb/jemandem%20etwas%20anh%C3%B6ren",
+        "verb/%C3%BCberh%C3%B6ren",
+        "verb/hinh%C3%B6ren",
+        "verb/wegh%C3%B6ren",
+        "verb/zuh%C3%B6ren",
+        "verb/sich%20umh%C3%B6ren"
+      ],
+      "synonyms": [
+        [],
+        []
+      ]
+    },
+    "verb/sich%20etwas%20anh%C3%B6ren": {
+      "family": [
+        "verb/abh%C3%B6ren",
+        "verb/verh%C3%B6ren",
+        "verb/heraush%C3%B6ren",
+        "verb/jemandem%20etwas%20anh%C3%B6ren",
+        "verb/%C3%BCberh%C3%B6ren",
+        "verb/hinh%C3%B6ren",
+        "verb/wegh%C3%B6ren",
+        "verb/zuh%C3%B6ren",
+        "verb/sich%20umh%C3%B6ren"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/jemandem%20etwas%20anh%C3%B6ren": {
+      "family": [
+        "verb/abh%C3%B6ren",
+        "verb/verh%C3%B6ren",
+        "verb/heraush%C3%B6ren",
+        "verb/sich%20etwas%20anh%C3%B6ren",
+        "verb/%C3%BCberh%C3%B6ren",
+        "verb/hinh%C3%B6ren",
+        "verb/wegh%C3%B6ren",
+        "verb/zuh%C3%B6ren",
+        "verb/sich%20umh%C3%B6ren"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/%C3%BCberh%C3%B6ren": {
+      "family": [
+        "verb/abh%C3%B6ren",
+        "verb/verh%C3%B6ren",
+        "verb/heraush%C3%B6ren",
+        "verb/sich%20etwas%20anh%C3%B6ren",
+        "verb/jemandem%20etwas%20anh%C3%B6ren",
+        "verb/hinh%C3%B6ren",
+        "verb/wegh%C3%B6ren",
+        "verb/zuh%C3%B6ren",
+        "verb/sich%20umh%C3%B6ren"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/hinh%C3%B6ren": {
+      "family": [
+        "verb/abh%C3%B6ren",
+        "verb/verh%C3%B6ren",
+        "verb/heraush%C3%B6ren",
+        "verb/sich%20etwas%20anh%C3%B6ren",
+        "verb/jemandem%20etwas%20anh%C3%B6ren",
+        "verb/%C3%BCberh%C3%B6ren",
+        "verb/wegh%C3%B6ren",
+        "verb/zuh%C3%B6ren",
+        "verb/sich%20umh%C3%B6ren"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/wegh%C3%B6ren": {
+      "family": [
+        "verb/abh%C3%B6ren",
+        "verb/verh%C3%B6ren",
+        "verb/heraush%C3%B6ren",
+        "verb/sich%20etwas%20anh%C3%B6ren",
+        "verb/jemandem%20etwas%20anh%C3%B6ren",
+        "verb/%C3%BCberh%C3%B6ren",
+        "verb/hinh%C3%B6ren",
+        "verb/zuh%C3%B6ren",
+        "verb/sich%20umh%C3%B6ren"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/zuh%C3%B6ren": {
+      "family": [
+        "verb/abh%C3%B6ren",
+        "verb/verh%C3%B6ren",
+        "verb/heraush%C3%B6ren",
+        "verb/sich%20etwas%20anh%C3%B6ren",
+        "verb/jemandem%20etwas%20anh%C3%B6ren",
+        "verb/%C3%BCberh%C3%B6ren",
+        "verb/hinh%C3%B6ren",
+        "verb/wegh%C3%B6ren",
+        "verb/sich%20umh%C3%B6ren"
+      ],
+      "synonyms": [
+        []
+      ]
+    },
+    "verb/sich%20umh%C3%B6ren": {
+      "family": [
+        "verb/abh%C3%B6ren",
+        "verb/verh%C3%B6ren",
+        "verb/heraush%C3%B6ren",
+        "verb/sich%20etwas%20anh%C3%B6ren",
+        "verb/jemandem%20etwas%20anh%C3%B6ren",
+        "verb/%C3%BCberh%C3%B6ren",
+        "verb/hinh%C3%B6ren",
+        "verb/wegh%C3%B6ren",
+        "verb/zuh%C3%B6ren"
+      ],
+      "synonyms": [
+        []
+      ]
+    }
+  }
+}

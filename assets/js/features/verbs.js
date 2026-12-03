@@ -2,6 +2,8 @@ import { verbs } from '../../data/verbs.js';
 import { verbCombo } from '../../data/verbCombo.js';
 import { escapeHtml, safeItalicizeEnding } from '../utils/html.js';
 import { showEmptyRow } from '../utils/table.js';
+import { loadWortschatzData } from './wortschatz.js';
+import { indexWortgruppen } from './wortschatz-links.js';
 
 export function initVerbs() {
     // --- Verben Logic ---
@@ -49,6 +51,7 @@ export function initVerbs() {
     const filterVerbComboVerb = document.getElementById('filter-verb-combo-verb');
     const verbComboSearchInput = document.getElementById('verb-combo-search');
     let currentVerbComboSearchTerm = '';
+    let findWortgruppe;
     const normalizeVerbSortKey = (value) => value.toLowerCase().replace(/^sich\s+/i, '').trim();
     const renderVerbComboTable = () => {
         if (!tbodyVerbCombo) return;
@@ -175,7 +178,11 @@ export function initVerbs() {
                     cells.push(`<td rowspan="${group.rows.length}" class="px-4 py-4 font-semibold text-black border-r border-gray-100 align-top">${escapeHtml(group.verb)}</td>`);
                 }
 
-                cells.push(`<td class="px-4 py-4 text-[#1C1C1E] border-r border-gray-100 align-top">${escapeHtml(row.combo)}</td>`);
+                const phrase = row.combo === row.fullCombo.trim() ? row.fullCombo : `${row.combo} ${group.verb}`;
+                const href = findWortgruppe?.(phrase);
+                const label = escapeHtml(row.combo);
+                const comboLabel = href ? `<a class="wortschatz-crosslink" href="${escapeHtml(href)}">${label}</a>` : label;
+                cells.push(`<td class="px-4 py-4 text-[#1C1C1E] border-r border-gray-100 align-top">${comboLabel}</td>`);
                 cells.push(`<td class="px-4 py-4 text-gray-600 italic align-top">${highlightExampleCombo(row.fullCombo, row.example)}</td>`);
 
                 tr.innerHTML = cells.join('');
@@ -282,4 +289,15 @@ export function initVerbs() {
     filterVokal.addEventListener('change', applyFilters);
     renderVerbenTable(verbs);
     renderVerbComboTable();
+    return async () => {
+        if (findWortgruppe) return;
+        try {
+            const { entries } = await loadWortschatzData();
+            if (findWortgruppe) return;
+            findWortgruppe = indexWortgruppen(entries);
+            renderVerbComboTable();
+        } catch {
+            // Combinations stay available if the vocabulary cannot be loaded.
+        }
+    };
 }

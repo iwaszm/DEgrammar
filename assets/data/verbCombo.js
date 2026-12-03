@@ -24,7 +24,8 @@ export const verbCombo = [
       { combo: "etw. unter Kontrolle bringen", ex: "Durch vorsichtiges Bremsen brachte er das Fahrzeug wieder unter Kontrolle." },
       { combo: "etw. zum Abschluss bringen", ex: "Die Kommission will ihre Untersuchung bald zum Abschluss bringen." },
       { combo: "etw. zum Ausdruck bringen", ex: "In seiner Abschiedsrede brachte der Chef seinen Dank für die gute Zusammenarbeit zum Ausdruck." },
-      { combo: "etw. zur Sprache bringen", ex: "Bevor wir abstimmen, möchte ich noch ein weiteres Argument zur Sprache bringen." }
+      { combo: "etw. zur Sprache bringen", ex: "Bevor wir abstimmen, möchte ich noch ein weiteres Argument zur Sprache bringen." },
+      { combo: "in Verlegenheit bringen", ex: "Mit der Frage ‚Und, wann heiratest du endlich?' hat seine Tante ihn bei der Familienfeier total in Verlegenheit gebracht." }
     ]
   },
   {
@@ -34,7 +35,8 @@ export const verbCombo = [
       { combo: "die Flucht ergreifen", ex: "Als die Antilopen den Löwen entdeckten, ergriffen sie die Flucht." },
       { combo: "die Initiative ergreifen", ex: "Wenn niemand die Initiative ergreift, wird alles beim Alten bleiben." },
       { combo: "die Macht ergreifen", ex: "Eine Offiziersclique hat geputscht und die Macht ergriffen." },
-      { combo: "eine Maßnahme / Maßnahmen ergreifen", ex: "Die Zentralbank muss Maßnahmen ergreifen, um die Inflation zu dämpfen." }
+      { combo: "eine Maßnahme / Maßnahmen ergreifen", ex: "Die Zentralbank muss Maßnahmen ergreifen, um die Inflation zu dämpfen." },
+      { combo: "das Wort ergreifen", ex: "In der Debatte über die neuen Corona-Regeln hat der Gesundheitsminister zuerst das Wort ergriffen." }
     ]
   },
   {
@@ -79,7 +81,8 @@ export const verbCombo = [
       { combo: "jdm. einen Rat geben / erteilen", ex: "Der Arzt gab / erteilte der Patientin den dringenden Rat, das Rauchen aufzugeben." },
       { combo: "Unterricht erteilen", ex: "Herr Klein gibt / erteilt Unterricht im Lehrgebiet Deutsch als Fremdsprache." },
       { combo: "jdm. eine Absage erteilen", ex: "Die liberale Partei erteilte dem Koalitionsangebot der Sozialisten eine Absage." },
-      { combo: "jdm. einen Auftrag erteilen", ex: "Der Auftrag zum Bau der Autobahnbrücke wurde einer belgischen Firma erteilt." }
+      { combo: "jdm. einen Auftrag erteilen", ex: "Der Auftrag zum Bau der Autobahnbrücke wurde einer belgischen Firma erteilt." },
+      { combo: "grünes Licht geben", ex: "Sie hat mir zum Glück grünes Licht gegeben." }
     ]
   },
   {
@@ -128,7 +131,8 @@ export const verbCombo = [
       { combo: "einen Fehler machen", ex: "Intelligente Menschen machen denselben Fehler nur einmal, dumme immer wieder." },
       { combo: "sich Gedanken machen", ex: "Mach dir nicht zu viele Gedanken über die Zukunft!" },
       { combo: "sich Sorgen machen", ex: "Um kranke Kinder machen Eltern sich immer Sorgen." },
-      { combo: "jdm. Mut machen", ex: "Es ist wichtig, ängstlichen Kindern vor einer Prüfung Mut zu machen." }
+      { combo: "jdm. Mut machen", ex: "Es ist wichtig, ängstlichen Kindern vor einer Prüfung Mut zu machen." },
+      { combo: "Abstriche machen", ex: "Um den Termin einzuhalten, müssen wir bei der Qualität der Arbeit Abstriche machen." }
     ]
   },
   {
@@ -149,7 +153,8 @@ export const verbCombo = [
       { combo: "etw. in Empfang nehmen", ex: "Er nahm das Geld dankend in Empfang." },
       { combo: "etw. in Kauf nehmen", ex: "Wer sein Geld in Aktien anlegt, muss bereit sein, Verluste in Kauf zu nehmen." },
       { combo: "jdn./etw. in Schutz nehmen", ex: "Es ist ganz natürlich, dass Eltern ihre Kinder in Schutz nehmen." },
-      { combo: "etw. zur Kenntnis nehmen", ex: "Ich habe zur Kenntnis nehmen müssen, dass mein Antrag abgelehnt worden ist." }
+      { combo: "etw. zur Kenntnis nehmen", ex: "Ich habe zur Kenntnis nehmen müssen, dass mein Antrag abgelehnt worden ist." },
+      { combo: "etw. in Angriff nehmen", ex: "Nächstes Jahr nehme ich das endlich in Angriff." }
     ]
   },
   {
@@ -158,7 +163,8 @@ export const verbCombo = [
     items: [
       { combo: "etw. Beachtung schenken", ex: "Der Warnung vor einem Ausbruch des Vulkans schenkte die Bevölkerung kaum Beachtung." },
       { combo: "etw. Glauben schenken", ex: "Den Berichten von Reisenden über Riesen und Zwerge schenkte man früher Glauben." },
-      { combo: "jdm. Vertrauen schenken", ex: "Sie sollten niemandem Ihr Vertrauen schenken, der Ihnen ungewöhnlich hohe Zinsen verspricht." }
+      { combo: "jdm. Vertrauen schenken", ex: "Sie sollten niemandem Ihr Vertrauen schenken, der Ihnen ungewöhnlich hohe Zinsen verspricht." },
+      { combo: "jdm. Aufmerksamkeit schenken", ex: "Die Kinder schenkten der Lehrerin ihre volle Aufmerksamkeit." }
     ]
   },
   {
@@ -276,6 +282,20 @@ export const verbCombo = [
       { combo: "in Gefahr sein", ex: "Das bedrohte Naturreservat ist durch den Bergbau in großer Gefahr." },
       { combo: "in Kraft sein", ex: "Das neue Verkehrsgesetz ist seit Beginn des Monats in Kraft." },
       { combo: "in der Lage sein (zu + Inf.)", ex: "Aufgrund seiner Verletzung war der Sportler nicht in der Lage anzutreten." }
+    ]
+  },
+  {
+    verb: "versetzen",
+    items: [
+      { combo: "jdn. in Aufregung versetzen", ex: "Der Feueralarm versetzte alle in Aufregung." },
+      { combo: "jdn. in die Lage versetzen", ex: "Die neue Software versetzt uns in die Lage, viel schneller auf die Anfragen unserer Kunden reagieren zu können." }
+    ]
+  },
+  {
+    verb: "verschaffen",
+    items: [
+      { combo: "sich Gehör verschaffen", ex: "Die Demonstranten wollen sich bei der Politik Gehör verschaffen." },
+      { combo: "sich Zugang verschaffen", ex: "Die Diebe verschafften sich Zugang zu der Garage und klauten ein Auto." }
     ]
   }
 ];

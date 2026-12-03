@@ -2,10 +2,20 @@ import { substantivFamilienHeaders, substantivFamilienRows } from '../../data/su
 import { substantivFamilienPrefixHints, substantivFamilienGlosses } from '../../data/substantivFamilienGlosses.js';
 import { escapeHtml } from '../utils/html.js';
 import { showEmptyRow } from '../utils/table.js';
+import { loadWortschatzData } from './wortschatz.js';
+import { indexFamilyWords } from './wortschatz-links.js';
 
 export function initNounFamilies() {
     const substantivFamilienSearchInput = document.getElementById('substantiv-familien-search');
     let currentSubstantivFamilienSearchTerm = '';
+    let vocabularyLinks;
+    const renderWord = (label, kind, word = label) => {
+        const href = vocabularyLinks?.(word, kind);
+        const text = escapeHtml(label);
+        return href
+            ? `<a class="wortschatz-crosslink" href="${escapeHtml(href)}">${text}</a>`
+            : text;
+    };
     const renderSubstantivFamilienHeader = (header, index) => {
         if (index === 0) return escapeHtml(header);
         const hint = substantivFamilienPrefixHints[header];
@@ -23,7 +33,7 @@ export function initNounFamilies() {
             .filter(Boolean)
             .map(word => `
                 <span class="substantiv-familien-nomen">
-                    <span class="substantiv-familien-nomen-word">${escapeHtml(word)}</span>
+                    <span class="substantiv-familien-nomen-word">${renderWord(word, 'nomen')}</span>
                     <span class="substantiv-familien-nomen-gloss">${escapeHtml(getSubstantivFamilienGloss(word))}</span>
                 </span>
             `)
@@ -36,15 +46,17 @@ export function initNounFamilies() {
             .map((line, index) => {
                 const cleanedLine = line.replace(/^Kernverb:\s*/i, '');
                 if (index === 0) {
-                    return `<span class="substantiv-familien-stamm-verb">${escapeHtml(cleanedLine)}</span>`;
+                    return `<span class="substantiv-familien-stamm-verb">${renderWord(cleanedLine, 'verb')}</span>`;
                 }
 
                 const match = cleanedLine.match(/^(\S+)\s+(.+)$/);
                 if (!match) {
-                    return `<span class="substantiv-familien-stamm-nomen"><strong>${escapeHtml(cleanedLine)}</strong></span>`;
+                    return `<span class="substantiv-familien-stamm-nomen"><strong>${renderWord(cleanedLine, 'nomen')}</strong></span>`;
                 }
 
-                return `<span class="substantiv-familien-stamm-nomen">${escapeHtml(match[1])} <strong>${escapeHtml(match[2])}</strong></span>`;
+                const [, article, stem] = match;
+                const word = `${article} ${stem.replace(/^-/, '')}`;
+                return `<span class="substantiv-familien-stamm-nomen">${escapeHtml(article)} <strong>${renderWord(stem, 'nomen', word)}</strong></span>`;
             })
             .join('');
     };
@@ -95,4 +107,15 @@ export function initNounFamilies() {
         renderSubstantivFamilienTable();
     });
     renderSubstantivFamilienTable();
+    return async () => {
+        if (vocabularyLinks) return;
+        try {
+            const { entries } = await loadWortschatzData();
+            if (vocabularyLinks) return;
+            vocabularyLinks = indexFamilyWords(entries);
+            renderSubstantivFamilienTable();
+        } catch {
+            // The family table is still available when the vocabulary cannot be loaded.
+        }
+    };
 }

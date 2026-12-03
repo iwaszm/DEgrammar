@@ -23,19 +23,21 @@ class FakeElement {
     addEventListener(name, handler) { this.handlers.set(name, handler); }
     click() { this.handlers.get('click')?.({ stopPropagation() {} }); }
     focus() { this.focused = true; }
+    querySelector() { return null; }
+    prepend(child) { this.firstChild = child; }
 }
 
 test('URL navigation, history, menu state and unknown routes', () => {
     const ids = [
-        'main-nav-container', 'page-title',
+        'main-nav-container', 'page-title', 'default-title-slot',
         'nav-basis', 'nav-pronomen', 'nav-artikel', 'nav-plural-regeln',
         'nav-nomen', 'nav-substantiv-familien', 'nav-v2n', 'nav-a2n',
         'nav-verben', 'nav-verben-page', 'nav-verb-combo',
-        'nav-praepositionen', 'nav-praepositionen-page', 'nav-praepositionen-combo',
+        'nav-praepositionen', 'nav-praepositionen-page', 'nav-praepositionen-combo', 'nav-wortschatz',
         'nav-basis-menu', 'nav-nomen-menu', 'nav-verben-menu', 'nav-praepositionen-menu',
         'page-pronomen', 'page-artikel', 'page-plural-regeln',
         'page-v2n', 'page-a2n', 'page-substantiv-familien',
-        'page-verben', 'page-verb-combo', 'page-praepositionen', 'page-praepositionen-combo'
+        'page-verben', 'page-verb-combo', 'page-praepositionen', 'page-praepositionen-combo', 'page-wortschatz'
     ];
     const elements = new Map(ids.map(id => [id, new FakeElement(id)]));
     const documentHandlers = new Map();
@@ -45,7 +47,7 @@ test('URL navigation, history, menu state and unknown routes', () => {
         getElementById: id => elements.get(id),
         addEventListener: (name, handler) => documentHandlers.set(name, handler)
     };
-    globalThis.location = { hash: '#verb-combo' };
+    globalThis.location = { hash: '' };
     globalThis.history = {
         pushState: (_state, _title, hash) => { location.hash = hash; },
         replaceState: (_state, _title, hash) => { location.hash = hash; }
@@ -56,7 +58,14 @@ test('URL navigation, history, menu state and unknown routes', () => {
     };
     const get = id => elements.get(id);
 
-    initNavigation();
+    const activated = [];
+    initNavigation((page, route) => activated.push({ page, route }));
+    assert.equal(location.hash, '#wortschatz');
+    assert.equal(get('page-wortschatz').classList.contains('hidden'), false);
+    assert.equal(get('nav-wortschatz').getAttribute('aria-current'), 'page');
+
+    location.hash = '#verb-combo';
+    windowHandlers.get('hashchange')();
     assert.equal(get('page-verb-combo').classList.contains('hidden'), false);
     assert.equal(get('page-pronomen').classList.contains('hidden'), true);
     assert.equal(get('nav-verb-combo').getAttribute('aria-current'), 'page');
@@ -89,14 +98,34 @@ test('URL navigation, history, menu state and unknown routes', () => {
     assert.equal(get('nav-verben').getAttribute('aria-expanded'), 'false');
     assert.equal(get('nav-verben').focused, true);
 
+    get('nav-wortschatz').click();
+    assert.equal(location.hash, '#wortschatz');
+    assert.equal(get('page-wortschatz').classList.contains('hidden'), false);
+    assert.equal(get('nav-wortschatz').getAttribute('aria-current'), 'page');
+    assert.equal(activated.at(-1).page, 'wortschatz');
+    window.switchPage('wortschatz/verb/abarbeiten');
+    assert.equal(location.hash, '#wortschatz/verb/abarbeiten');
+    assert.equal(get('page-wortschatz').classList.contains('hidden'), false);
+    assert.equal(activated.at(-1).route, 'wortschatz/verb/abarbeiten');
+    location.hash = '#wortschatz/adjektiv/unverz%C3%BCglich';
+    windowHandlers.get('hashchange')();
+    assert.equal(location.hash, '#wortschatz/adjektiv/unverz%C3%BCglich');
+    assert.equal(activated.at(-1).route, 'wortschatz/adjektiv/unverz%C3%BCglich');
+
     location.hash = '#verb-combo';
     windowHandlers.get('popstate')();
     assert.equal(get('page-verb-combo').classList.contains('hidden'), false);
+    assert.equal(get('page-wortschatz').classList.contains('hidden'), true);
+
+    location.hash = '#wortschatz';
+    windowHandlers.get('popstate')();
+    assert.equal(get('page-wortschatz').classList.contains('hidden'), false);
+    assert.equal(get('page-title').textContent, 'Wortschatz');
 
     location.hash = '#unknown';
     windowHandlers.get('hashchange')();
-    assert.equal(location.hash, '#pronomen');
-    assert.equal(get('page-pronomen').classList.contains('hidden'), false);
+    assert.equal(location.hash, '#wortschatz');
+    assert.equal(get('page-wortschatz').classList.contains('hidden'), false);
 
     location.hash = '#nomen-bildung';
     windowHandlers.get('hashchange')();

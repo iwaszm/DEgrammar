@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Deutsche Grammatik</title>
     <link rel="stylesheet" href="./assets/css/tailwind.generated.css">
-    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/style.css?v=3">
     <style>html { overflow-y: scroll; }</style>
 </head>
 <body class="text-[#1C1C1E] pb-12 bg-white">
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
+    <main class="w-full px-4 sm:px-6 lg:px-8">
         
         <!-- Navigation Bar (iOS Segmented Control) -->
-        <nav id="main-nav-container" aria-label="Grammatikbereiche" class="relative z-40 mb-10 transition-all duration-300 hidden opacity-0 pointer-events-none">
-            <div class="mx-auto flex w-full max-w-3xl justify-center">
-                <div class="grid w-full grid-cols-2 gap-1 rounded-2xl border border-white/20 bg-[#E5E5EA]/80 p-1 shadow-sm backdrop-blur-md sm:grid-cols-4">
-                    <div class="relative sm:row-start-1 sm:col-start-1">
+        <nav id="main-nav-container" aria-label="Grammatikbereiche" class="hidden opacity-0 pointer-events-none">
+            <div class="nav-segments">
+                <div class="nav-grid grid w-full grid-cols-2 gap-1 rounded-2xl border border-white/20 bg-[#E5E5EA]/80 p-1 shadow-sm backdrop-blur-md">
+                    <button id="nav-wortschatz" class="nav-wortschatz w-full px-3 py-2 rounded-xl text-sm font-semibold text-[#8E8E93] hover:text-black">
+                        Wortschatz
+                    </button>
+                    <div class="relative">
                         <button id="nav-basis" aria-expanded="false" aria-controls="nav-basis-menu" aria-haspopup="true" class="w-full px-3 sm:px-5 py-2 rounded-xl text-sm font-semibold transition-all duration-200 text-[#8E8E93] hover:text-black whitespace-nowrap">
                             Basis
                         </button>
@@ -25,7 +28,7 @@
                             <button id="nav-plural-regeln" class="w-full px-3 py-2 rounded-xl text-left text-sm font-semibold transition-all duration-200 text-[#8E8E93] hover:bg-[#F2F2F7] hover:text-black whitespace-nowrap">Plural-Regeln</button>
                         </div>
                     </div>
-                    <div class="relative sm:row-start-1 sm:col-start-2">
+                    <div class="relative">
                         <button id="nav-nomen" aria-expanded="false" aria-controls="nav-nomen-menu" aria-haspopup="true" class="w-full px-3 sm:px-5 py-2 rounded-xl text-sm font-semibold transition-all duration-200 text-[#8E8E93] hover:text-black whitespace-nowrap">
                             Nomen
                         </button>
@@ -41,7 +44,7 @@
                             </button>
                         </div>
                     </div>
-                    <div class="relative sm:row-start-1 sm:col-start-3">
+                    <div class="relative">
                         <button id="nav-verben" aria-expanded="false" aria-controls="nav-verben-menu" aria-haspopup="true" class="w-full px-3 sm:px-5 py-2 rounded-xl text-sm font-semibold transition-all duration-200 text-[#8E8E93] hover:text-black whitespace-nowrap">
                             Verb
                         </button>
@@ -54,7 +57,7 @@
                             </button>
                         </div>
                     </div>
-                    <div class="relative sm:row-start-1 sm:col-start-4">
+                    <div class="relative">
                         <button id="nav-praepositionen" aria-expanded="false" aria-controls="nav-praepositionen-menu" aria-haspopup="true" class="w-full px-3 sm:px-5 py-2 rounded-xl text-sm font-semibold transition-all duration-200 text-[#8E8E93] hover:text-black whitespace-nowrap">
                             Präp
                         </button>
@@ -69,13 +72,39 @@
                     </div>
                 </div>
             </div>
+            <div class="site-search" role="search">
+                <input id="site-search" type="search" aria-label="Alle Bereiche durchsuchen" placeholder="Alle Bereiche durchsuchen …" autocomplete="off" aria-controls="site-results">
+                <div id="site-results" hidden></div>
+            </div>
         </nav>
 
+        <div id="default-title-slot"></div>
         <h1 id="page-title" class="text-2xl font-bold text-black mb-6"></h1>
 
         <!-- Content Pages -->
+        <div id="page-wortschatz" class="hidden wortschatz">
+            <div class="page-toolbar"></div>
+            <div class="wortschatz-tools">
+                <label>Wortschatz durchsuchen
+                    <input id="wortschatz-query" type="search" placeholder="z. B. freuen oder Herz" autocomplete="off" maxlength="250">
+                </label>
+                <label>Wortart
+                    <select id="wortschatz-kind">
+                        <option value="">Alle Wortarten</option>
+                        <option value="verb">Verben</option>
+                        <option value="adjektiv">Adjektive</option>
+                        <option value="nomen">Nomen</option>
+                        <option value="wortgruppe">Wortgruppen</option>
+                        <option value="weitere">Weitere</option>
+                    </select>
+                </label>
+            </div>
+            <p id="wortschatz-status" role="status"></p>
+            <button type="button" class="wortschatz-retry" id="wortschatz-retry" hidden>Erneut versuchen</button>
+            <div id="wortschatz-results"></div>
+        </div>
         <div id="page-verben" class="hidden">
-            <div class="mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="page-toolbar mb-6 flex flex-col md:flex-row md:items-center gap-4">
                 <div id="filter-typ-tags" class="flex flex-wrap items-center gap-2"><span class="text-sm font-semibold text-[#8E8E93] mr-1">Typ:</span></div>
                 <div class="flex flex-col sm:flex-row gap-3 md:items-center md:ml-auto">
                     <div class="relative">
@@ -94,7 +123,7 @@
         </div>
 
         <div id="page-verb-combo" class="hidden">
-            <div class="mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="page-toolbar mb-6 flex flex-col md:flex-row md:items-center gap-4">
                 <div class="flex flex-col sm:flex-row gap-3 md:items-center md:ml-auto">
                     <div class="relative">
                         <select id="filter-verb-combo-verb" aria-label="Nach Verb filtern" class="ios-select bg-[#E5E5EA] text-[#1C1C1E] text-sm font-medium py-1.5 pl-4 pr-10 rounded-full appearance-none focus:outline-none focus:ring-2 focus:ring-[#007AFF] transition-shadow cursor-pointer">
@@ -447,7 +476,7 @@
 
         <div id="page-substantiv-familien" class="hidden">
             <section class="substantiv-familien-panel bg-white rounded-[2rem] shadow-sm overflow-hidden border border-gray-100">
-                <div class="substantiv-familien-toolbar px-5 py-4 bg-gray-50/80 border-b border-gray-100 flex flex-col md:flex-row md:items-center gap-4">
+                <div class="page-toolbar substantiv-familien-toolbar px-5 py-4 bg-gray-50/80 border-b border-gray-100 flex flex-col md:flex-row md:items-center gap-4">
                     <div>
                         <p class="text-sm text-[#8E8E93] mt-1">Nomenfamilien nach Kernverb und Präfix.</p>
                     </div>
@@ -469,12 +498,12 @@
         </div>
 
         <div id="page-praepositionen" class="hidden">
-            <div class="mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4"><div id="filter-prep-case-tags" class="flex flex-wrap items-center gap-2"><span class="text-sm font-semibold text-[#8E8E93] mr-1">Kasus:</span></div><div class="flex flex-col sm:flex-row gap-3 md:items-center md:ml-auto"><div class="relative"><select id="filter-prep-prep" aria-label="Nach Präposition filtern" class="ios-select bg-[#E5E5EA] text-[#1C1C1E] text-sm font-medium py-1.5 pl-4 pr-10 rounded-full appearance-none focus:outline-none focus:ring-2 focus:ring-[#007AFF] transition-shadow cursor-pointer"><option value="all">Alle</option></select></div></div></div>
+            <div class="page-toolbar mb-6 flex flex-col md:flex-row md:items-center gap-4"><div id="filter-prep-case-tags" class="flex flex-wrap items-center gap-2"><span class="text-sm font-semibold text-[#8E8E93] mr-1">Kasus:</span></div><div class="flex flex-col sm:flex-row gap-3 md:items-center md:ml-auto"><div class="relative"><select id="filter-prep-prep" aria-label="Nach Präposition filtern" class="ios-select bg-[#E5E5EA] text-[#1C1C1E] text-sm font-medium py-1.5 pl-4 pr-10 rounded-full appearance-none focus:outline-none focus:ring-2 focus:ring-[#007AFF] transition-shadow cursor-pointer"><option value="all">Alle</option></select></div></div></div>
             <div class="bg-white rounded-[2rem] shadow-sm overflow-hidden border border-gray-100"><div class="overflow-x-auto"><table class="w-full text-left border-collapse" id="praepositionen-table"><thead class="glass-header text-[#8E8E93] text-xs uppercase tracking-wider sticky top-0 z-10"><tr><th class="px-3 py-4 font-semibold border-b border-gray-200 w-24"><span class="block">Präp</span><span class="block">Kasus</span></th><th class="px-4 py-4 font-semibold border-b border-gray-200 w-[44%]">Raum</th><th class="px-4 py-4 font-semibold border-b border-gray-200 w-[44%]">Zeit</th></tr></thead><tbody class="text-[15px] divide-y divide-gray-100"></tbody></table></div></div>
         </div>
 
         <div id="page-praepositionen-combo" class="hidden">
-            <div class="mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="page-toolbar mb-6 flex flex-col md:flex-row md:items-center gap-4">
                 <div id="filter-prep-combo-case-tags" class="flex flex-wrap items-center gap-2"><span class="text-sm font-semibold text-[#8E8E93] mr-1">Kasus:</span></div>
                 <div class="flex flex-col sm:flex-row gap-3 md:items-center md:ml-auto">
                     <div class="relative">
@@ -496,6 +525,6 @@
 
     </main>
 
-    <script type="module" src="./assets/js/app.js"></script>
+    <script type="module" src="./assets/js/app.js?v=4"></script>
 </body>
 </html>

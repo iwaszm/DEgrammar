@@ -2,6 +2,8 @@ import { praepositionen } from '../../data/praepositionen.js';
 import { praepositionenCombo } from '../../data/praepositionenCombo.js';
 import { escapeHtml, sanitizeTrustedMarkup } from '../utils/html.js';
 import { showEmptyRow } from '../utils/table.js';
+import { loadWortschatzData } from './wortschatz.js';
+import { indexPrepCombinations } from './wortschatz-links.js';
 
 export function initPrepositions() {
     // --- Präpositionen Logic ---
@@ -13,6 +15,7 @@ export function initPrepositions() {
     const selectedPrepCases = new Set(); 
     const selectedPrepComboCases = new Set();
     let currentPrepComboSearchTerm = '';
+    let findPrepCombination;
     const caseStyles = {
         DAT: 'bg-green-100 text-green-700',
         AKK: 'bg-blue-100 text-blue-700',
@@ -440,15 +443,19 @@ export function initPrepositions() {
             return matchesCase && matchesPrep && matchesSearch;
         });
 
-        const renderEntries = (arr, kasus, type) => {
+        const renderEntries = (arr, kasus, type, prep) => {
             const entries = sortAndDedupEntries(arr);
             if (entries.length === 0) return '<span class="text-sm text-gray-300">-</span>';
             return `<ul class="list-none space-y-3">
-                ${entries.map(entry => `
-                    <li class="pl-3 border-l-2 border-gray-100">
+                ${entries.map(entry => {
+                    const href = findPrepCombination?.(entry.combo, type, prep);
+                    return `
+                    <li class="pl-3 border-l-2 border-gray-100" data-search-label="${escapeHtml(entry.combo)}">
+                        ${href ? `<a class="wortschatz-crosslink text-sm" href="${escapeHtml(href)}">${escapeHtml(entry.combo)}</a>` : ''}
                         <div class="text-[13px] text-gray-500 italic mt-0.5 leading-snug">${styleSentenceMarkup(entry, kasus, type)}</div>
                     </li>
-                `).join('')}
+                `;
+                }).join('')}
             </ul>`;
         };
 
@@ -464,9 +471,9 @@ export function initPrepositions() {
                         <div class="mt-1 text-xs ${cls} bg-transparent px-0 py-0 rounded-none">${escapeHtml(item.kasus)}</div>
                     </div>
                 </td>
-                <td class="px-4 py-4 align-top border-r border-gray-100">${renderEntries(item.norm, item.kasus, 'norm')}</td>
-                <td class="px-4 py-4 align-top border-r border-gray-100">${renderEntries(item.verb, item.kasus, 'verb')}</td>
-                <td class="px-4 py-4 align-top">${renderEntries(item.adj, item.kasus, 'adj')}</td>
+                <td class="px-4 py-4 align-top border-r border-gray-100">${renderEntries(item.norm, item.kasus, 'norm', item.prep)}</td>
+                <td class="px-4 py-4 align-top border-r border-gray-100">${renderEntries(item.verb, item.kasus, 'verb', item.prep)}</td>
+                <td class="px-4 py-4 align-top">${renderEntries(item.adj, item.kasus, 'adj', item.prep)}</td>
             `;
 
             tbody.appendChild(tr);
@@ -575,4 +582,15 @@ export function initPrepositions() {
     compactPraepositionenHeaders();
     renderPraepositionenTable();
     renderPraepositionenComboTable();
+    return async () => {
+        if (findPrepCombination) return;
+        try {
+            const { entries } = await loadWortschatzData();
+            if (findPrepCombination) return;
+            findPrepCombination = indexPrepCombinations(entries);
+            renderPraepositionenComboTable();
+        } catch {
+            // Combinations stay available if the vocabulary cannot be loaded.
+        }
+    };
 }

@@ -1,4 +1,4 @@
-const pageConfig = [
+export const pageConfig = [
     { id: 'pronomen', label: 'Pronomen', button: 'nav-pronomen', parent: 'nav-basis' },
     { id: 'artikel', label: 'Artikel', button: 'nav-artikel', parent: 'nav-basis' },
     { id: 'plural-regeln', label: 'Plural-Regeln', button: 'nav-plural-regeln', parent: 'nav-basis' },
@@ -8,7 +8,8 @@ const pageConfig = [
     { id: 'verben', label: 'Verben', button: 'nav-verben-page', parent: 'nav-verben' },
     { id: 'verb-combo', label: 'Verbkombinationen', button: 'nav-verb-combo', parent: 'nav-verben' },
     { id: 'praepositionen', label: 'Präpositionen', button: 'nav-praepositionen-page', parent: 'nav-praepositionen' },
-    { id: 'praepositionen-combo', label: 'Präpositionale Verbindungen', button: 'nav-praepositionen-combo', parent: 'nav-praepositionen' }
+    { id: 'praepositionen-combo', label: 'Präpositionale Verbindungen', button: 'nav-praepositionen-combo', parent: 'nav-praepositionen' },
+    { id: 'wortschatz', label: 'Wortschatz', button: 'nav-wortschatz' }
 ];
 
 const menuConfig = [
@@ -23,14 +24,14 @@ const legacyPages = {
     'nomen-bildung': 'v2n'
 };
 
-export function initNavigation() {
+export function initNavigation(onPage = () => {}) {
     const nav = document.getElementById('main-nav-container');
     const pageTitle = document.getElementById('page-title');
     const pages = pageConfig.map(page => ({
         ...page,
         element: document.getElementById(`page-${page.id}`),
         buttonElement: document.getElementById(page.button),
-        parentElement: document.getElementById(page.parent)
+        parentElement: page.parent ? document.getElementById(page.parent) : null
     }));
     const menus = menuConfig.map(item => ({
         ...item,
@@ -45,8 +46,8 @@ export function initNavigation() {
     };
     const closeMenus = () => menus.forEach(item => setMenuOpen(item, false));
 
-    const renderPage = (pageId, scroll = false) => {
-        const current = validPages.has(pageId) ? pageId : 'pronomen';
+    const renderPage = (route, scroll = false) => {
+        const current = route.split('/')[0];
         closeMenus();
         pages.forEach(page => {
             const active = page.id === current;
@@ -60,8 +61,8 @@ export function initNavigation() {
 
         const currentPage = pages.find(page => page.id === current);
         const parent = currentPage.parentElement;
-        parent.classList.add('bg-white', 'shadow-sm', 'text-black');
-        parent.classList.remove('text-[#8E8E93]');
+        parent?.classList.add('bg-white', 'shadow-sm', 'text-black');
+        parent?.classList.remove('text-[#8E8E93]');
         menus.filter(item => item.buttonElement !== parent).forEach(item => {
             item.buttonElement.classList.remove('bg-white', 'shadow-sm', 'text-black');
             item.buttonElement.classList.add('text-[#8E8E93]');
@@ -69,21 +70,29 @@ export function initNavigation() {
 
         nav.classList.remove('hidden', 'opacity-0', 'pointer-events-none');
         pageTitle.textContent = currentPage.label;
+        const titleSlot = currentPage.element.querySelector('.page-toolbar') || document.getElementById('default-title-slot');
+        titleSlot.prepend(pageTitle);
         document.title = `${currentPage.label} | Deutsche Grammatik`;
-        if (scroll) window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (scroll && current !== 'wortschatz') window.scrollTo({ top: 0, behavior: 'smooth' });
+        onPage(current, route, scroll);
     };
 
     const pageFromHash = () => location.hash.slice(1);
-    const navigate = pageId => {
-        const target = legacyPages[pageId] || pageId;
-        if (!validPages.has(target)) return;
-        if (pageFromHash() !== target) history.pushState(null, '', `#${target}`);
-        renderPage(target, true);
+    const resolveRoute = route => {
+        if (typeof route !== 'string') return null;
+        const normalized = Object.hasOwn(legacyPages, route) ? legacyPages[route] : route;
+        if (validPages.has(normalized) || normalized.startsWith('wortschatz/')) return normalized;
+        return null;
+    };
+    const navigate = (pageId, scroll = true, state = null) => {
+        const target = resolveRoute(pageId);
+        if (!target) return;
+        if (pageFromHash() !== target) history.pushState(state, '', `#${target}`);
+        renderPage(target, scroll);
     };
     const syncFromUrl = () => {
         const requested = pageFromHash();
-        const pageId = legacyPages[requested] || requested;
-        const target = validPages.has(pageId) ? pageId : 'pronomen';
+        const target = resolveRoute(requested) || 'wortschatz';
         if (requested !== target) history.replaceState(null, '', `#${target}`);
         renderPage(target);
     };

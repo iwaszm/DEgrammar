@@ -262,6 +262,17 @@ thead.glass-header {
     font-weight: 600;
 }
 
+.wortschatz-crosslink {
+    color: #15598a;
+    text-decoration: underline;
+    text-underline-offset: .15em;
+}
+
+.wortschatz-crosslink:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
 .substantiv-familien-nomen-gloss {
     margin-top: 0;
     color: var(--text-muted);
@@ -350,4 +361,124 @@ thead.glass-header {
 .ios-select {
     background-color: var(--bg-nav) !important;
     color: var(--text-main) !important;
+}
+
+#main-nav-container:not(.hidden) {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: .65rem 0;
+    margin-bottom: 1rem;
+    background: white;
+    border-bottom: 1px solid var(--border-gray);
+}
+.nav-segments { flex: 1 1 48rem; max-width: 48rem; min-width: 0; }
+.nav-wortschatz { grid-column: span 2; }
+
+@media (min-width: 640px) {
+    .nav-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .nav-wortschatz { grid-column: auto; }
+}
+
+.wortschatz {
+    --wortschatz-ink: #174b43;
+    --wortschatz-line: #dce5df;
+    max-width: 58rem;
+    margin-inline: auto;
+}
+.wortschatz-tools {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(10rem, 1fr);
+    gap: .75rem;
+    padding: 1rem;
+    border: 1px solid var(--wortschatz-line);
+    border-radius: 1rem;
+    background: #f4f8f5;
+}
+.wortschatz-tools label { display: grid; gap: .35rem; font-size: .875rem; font-weight: 650; }
+.wortschatz-tools input, .wortschatz-tools select {
+    min-width: 0;
+    padding: .6rem .75rem;
+    color: var(--text-main);
+    background: white;
+    border: 1px solid #aebfb4;
+    border-radius: .55rem;
+    font-weight: 400;
+}
+#wortschatz-status { color: #525c57; font-size: .875rem; }
+#wortschatz-status:not(:empty) { margin-block: .75rem .4rem; }
+.wortschatz-retry { margin-top: .5rem; color: var(--wortschatz-ink); text-decoration: underline; }
+.wortschatz-entry { border-top: 1px solid var(--wortschatz-line); }
+.wortschatz-tools[hidden] { display: none; }
+.wortschatz-result {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .75rem;
+    padding: .75rem .25rem;
+}
+.wortschatz-result a { min-width: 0; font-weight: 650; }
+.wortschatz-result:hover { background: #f4f8f5; }
+.wortschatz-back { display: inline-block; margin-bottom: .7rem; font-size: .9rem; }
+.wortschatz-detail {
+    padding: 1rem clamp(.8rem, 3vw, 1.5rem) 1.25rem;
+    border: 1px solid var(--wortschatz-line);
+    border-radius: 1rem;
+}
+.wortschatz.is-word-detail > .page-toolbar { display: none; }
+.wortschatz-core { font: 600 clamp(1.7rem, 5vw, 2.45rem) Georgia, serif; color: var(--wortschatz-ink); overflow-wrap: anywhere; }
+.wortschatz-detail-kind { display: inline-block; margin-block: .35rem .85rem; padding: .18rem .55rem; background: #e8f3ec; border-radius: .45rem; }
+.wortschatz-headword { margin-bottom: .95rem; font-weight: 650; }
+.wortschatz-related { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .5rem; margin-top: .65rem; font-size: .85rem; }
+.wortschatz-label { font-weight: 650; }
+.wortschatz-meaning { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem .6rem; }
+.wortschatz-related a { padding: .15rem .5rem; border-radius: .45rem; background: #e8f3ec; }
+.wortschatz-current-sense { background: #f4f8f5; }
+.wortschatz-kind { color: #505a55; font-size: .81rem; }
+.wortschatz-senses { display: grid; gap: .75rem; margin-bottom: .95rem; list-style: none; }
+.wortschatz-sense { border: 1px solid var(--wortschatz-line); border-radius: .8rem; padding: .85rem; }
+.wortschatz-usage { display: inline-block; padding: .13rem .5rem; border-radius: .45rem; font-size: .75rem; background: #e8f3ec; color: var(--wortschatz-ink); }
+.wortschatz-review { display: inline-block; padding: .13rem .5rem; border-radius: 1rem; font-size: .75rem; background: #fff0d6; color: #67491d; }
+.wortschatz-example-section, .wortschatz-sources { margin-top: .75rem; }
+.wortschatz-definition, .wortschatz-examples { margin-top: .25rem; }
+.wortschatz-examples { padding: 0; }
+.wortschatz-examples li + li { margin-top: .35rem; }
+.wortschatz-examples q { quotes: "„" "“" "‚" "‘"; }
+.wortschatz-examples strong { font-weight: 750; color: var(--wortschatz-ink); }
+.wortschatz-sources { display: flex; flex-wrap: wrap; align-items: baseline; gap: .45rem .65rem; font-size: .85rem; }
+.wortschatz-citation { margin-left: .25em; color: var(--wortschatz-ink); }
+.wortschatz a { color: var(--wortschatz-ink); text-decoration: underline; text-underline-offset: .15em; overflow-wrap: anywhere; }
+.wortschatz :focus-visible { outline: 2px solid var(--wortschatz-ink); outline-offset: 3px; }
+
+@media (max-width: 639px) {
+    .wortschatz-tools { grid-template-columns: auto; }
+}
+.site-search { position: relative; flex: 0 1 19rem; min-width: 0; }
+#site-search { width: 100%; padding: .55rem 1rem; border-radius: 2rem; background: #f2f2f7; font-size: .9rem; }
+#site-results:not([hidden]) {
+    position: absolute;
+    top: calc(100% + .4rem);
+    right: 0;
+    width: min(28rem, calc(100vw - 2rem));
+    max-height: 48vh;
+    overflow: auto;
+    background: white;
+    padding: .6rem;
+    border: 1px solid #ddd;
+    border-radius: 1rem;
+    box-shadow: 0 8px 26px #0002;
+}
+#site-results button { display: block; width: 100%; text-align: left; padding: .5rem; border-radius: .5rem; font-size: .9rem; }
+#site-results button:hover, #site-results button:focus-visible { background: #eef4fa; }
+#site-results small { display: block; color: #5c6270; }
+.page-toolbar { flex-wrap: wrap; }
+.page-toolbar #page-title { margin: 0; font-size: 1.2rem; line-height: 1.35; }
+@media (max-width: 639px) {
+    #main-nav-container:not(.hidden) { flex-direction: column; gap: .35rem; }
+    .nav-segments, .site-search { flex: auto; width: 100%; }
+    .nav-segments { position: relative; z-index: 1; }
 }
